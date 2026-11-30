@@ -82,9 +82,9 @@ export const siteData = {
     crossMark:
       "https://cyreseye.com/wp-content/uploads/2025/08/icon-02.png",
     title:
-      "MIGS Glaucoma Surgery in Mumbai | Dr. Cyres K. Mehta’s International Eye Centre",
+      "Glaucoma & MIGS Surgery in Mumbai | Dr. Cyres K. Mehta’s International Eye Centre",
     description:
-      "Minimally invasive glaucoma surgery in Mumbai using Hydrus® and iStent inject® W microstents at Dr. Cyres K. Mehta’s International Eye Centre, Colaba. Lower eye pressure, fewer drops, recovery in days.",
+      "Dedicated glaucoma care and Minimally Invasive Glaucoma Surgery (MIGS) in Mumbai using Hydrus® and iStent inject® W microstents, SLT Nano laser, and non-penetrating glaucoma surgery.",
   },
 
   nav: {
@@ -95,25 +95,24 @@ export const siteData = {
       { label: "Evidence", href: "/#reviews" },
     ] as NavLink[],
     cta: {
-      label: "Book a Consultation",
+      label: "Book Glaucoma Consult",
       href: "/visit-us",
     },
   },
 
   hero: {
-    ratingText: "50,000+ Procedures · 25+ Countries · Colaba, Mumbai",
+    ratingText: "Hydrus® · iStent inject® W · Glaucoma Care in Mumbai",
     starCount: 5,
     heading: "Minimally Invasive Glaucoma Surgery (MIGS)",
     cta: {
-      label: "Book a Consultation",
+      label: "Book a Glaucoma Consultation",
       href: "/visit-us",
     },
-    backgroundImage:
-      "https://cyreseye.com/wp-content/uploads/2026/02/Next-generation-robotic-cataract-surgery-in-Mumbai.png",
+    backgroundImage: "/images/migs/banner-hero-indian.jpg",
     backgroundAlt:
-      "Next-generation ophthalmic surgical theatre at Dr. Cyres K. Mehta’s International Eye Centre, Mumbai",
+      "Modern Mumbai eye care clinic lounge and patient consultation",
     videoPreview: {
-      thumbnail: "/images/migs/eye-anatomy-outflow.jpg",
+      thumbnail: "/images/migs/img1.jpeg",
       videoSrc: "/images/migs/video1.mp4",
       videoTitle: "Understanding MIGS",
       alt: "Understanding MIGS microstent video preview",
@@ -132,49 +131,49 @@ export const siteData = {
       label: "Hydrus® patients\nmedication-free at 5 years",
     },
     {
-      value: "50K+",
-      label: "Successful eye procedures\nby Dr. Cyres K. Mehta",
+      value: "55%",
+      label: "Less need for further\nglaucoma surgery at 5 years",
     },
   ] as MetricItem[],
 
   about: {
     editorialStatement:
-      "Before MIGS, the choices were often daily glaucoma drops for life or a major glaucoma operation, with little in between. MIGS works from inside the eye, uses the eye's natural drainage pathway, and leaves the outer wall untouched.",
-    heading: "Dr. Cyres K. Mehta — International Hero of Indian Ophthalmology",
+      "Glaucoma can damage the optic nerve silently as pressure builds inside the eye. Before MIGS, the choices were often daily glaucoma drops for life or a major filtering operation. MIGS works from inside the eye using its natural drainage pathway — leaving the outer wall untouched.",
+    heading: "Dr. Cyres K. Mehta — Pioneer in Non-Penetrating Glaucoma & MIGS",
     orbitImages: [
       {
         src: "https://cyreseye.com/wp-content/uploads/2026/02/dr-scaled-1.jpeg",
         alt: "Dr. Cyres K. Mehta — Surgical Chief, International Eye Centre",
       },
       {
-        src: "https://cyreseye.com/wp-content/uploads/2026/08/Alcon-Unity-VCS-new.jpeg",
-        alt: "Alcon Unity 4D Phaco robotic cataract surgery system",
+        src: "https://cyreseye.com/wp-content/uploads/2026/01/img01-1024x655.jpg",
+        alt: "Dr. Cyres K. Mehta receiving international ophthalmology award",
       },
       {
-        src: "https://cyreseye.com/wp-content/uploads/2026/01/the-human-eye-2.jpg",
-        alt: "Macro human eye anatomy and vision care",
+        src: "https://cyreseye.com/wp-content/uploads/2026/01/img04-1024x655.jpg",
+        alt: "Dr. Cyres K. Mehta honoured at ophthalmology felicitation ceremony",
       },
       {
-        src: "https://cyreseye.com/wp-content/uploads/2026/02/Next-generation-robotic-cataract-surgery-in-Mumbai.png",
-        alt: "Next-generation robotic cataract and glaucoma theatre in Mumbai",
+        src: "https://cyreseye.com/wp-content/uploads/2026/01/img08-1024x655.jpg",
+        alt: "Dr. Cyres K. Mehta international conference recognition",
       },
       {
-        src: "https://cyreseye.com/wp-content/uploads/2026/02/Dr.-Cyres-Mehtas-gold-medal-award.png",
-        alt: "Dr. Cyres K. Mehta receiving international ophthalmology gold medal",
+        src: "https://cyreseye.com/wp-content/uploads/2026/01/img12-1024x655.jpg",
+        alt: "Dr. Cyres K. Mehta award presentation",
       },
       {
-        src: "https://cyreseye.com/wp-content/uploads/2026/08/amazon-book-new.webp",
-        alt: "Published ophthalmology book by Dr. Cyres K. Mehta",
+        src: "https://cyreseye.com/wp-content/uploads/2026/01/img18-1024x655.jpg",
+        alt: "Dr. Cyres K. Mehta clinical excellence honour",
       },
     ] as OrbitImage[],
   },
 
   expertise: {
-    eyebrow: "THE IMPLANTS & TECHNOLOGY",
-    heading: "Two Implants, One Natural Goal",
+    eyebrow: "GLAUCOMA & MIGS EXPERTISE",
+    heading: "Two Microstents, One Natural Outflow Goal",
     centerCard: {
       heading: "Work with the eye's drainage system, not around it",
-      ctaLabel: "Book a Consultation",
+      ctaLabel: "Book a Glaucoma Consult",
       ctaHref: "/visit-us",
     },
     specialties: [
@@ -198,25 +197,25 @@ export const siteData = {
       },
       {
         title: "Natural Outflow Pathway",
-        image: "/images/migs/eye-anatomy-outflow.jpg",
-        alt: "3D visualization of Schlemm's canal and microstent outflow",
+        image:
+          "https://cyreseye.com/wp-content/uploads/2026/01/the-human-eye-2.jpg",
+        alt: "Macro human eye anatomy and natural drainage pathway",
         column: "left",
         size: "wide",
         fit: "cover",
       },
       {
-        title: "4D Phaco Alcon Unity™",
-        image:
-          "https://cyreseye.com/wp-content/uploads/2026/08/Alcon-Unity-VCS-new.jpeg",
-        alt: "Alcon Unity VCS robotic cataract and ophthalmic system",
+        title: "Slit-Lamp & Gonioscopy",
+        image: "/images/migs/banner-side.webp",
+        alt: "Patient undergoing slit-lamp drainage-angle examination",
         column: "right",
         size: "square",
         fit: "cover",
       },
       {
-        title: "Robotic Laser Suite",
+        title: "Diagnostic Precision",
         image: "https://cyreseye.com/wp-content/uploads/2026/08/machine.jpg",
-        alt: "Robotic laser and microsurgical diagnostic suite",
+        alt: "Advanced ophthalmic diagnostic and surgical system",
         column: "right",
         size: "square",
         fit: "cover",
@@ -225,7 +224,7 @@ export const siteData = {
         title: "Glaucoma Management",
         image:
           "https://cyreseye.com/wp-content/uploads/2026/01/Glaucoma-Management-1.webp",
-        alt: "Comprehensive glaucoma diagnostics and care at International Eye Centre",
+        alt: "Comprehensive glaucoma care at Dr. Cyres K. Mehta’s International Eye Centre",
         column: "right",
         size: "wide",
         fit: "cover",
@@ -234,14 +233,14 @@ export const siteData = {
   },
 
   howItWorks: {
-    eyebrow: "HOW IT WORKS",
+    eyebrow: "HOW MIGS WORKS",
     heading: "How MIGS Lowers Eye Pressure",
     steps: [
       {
         step: "Step 01",
         title: "Bypass",
         description:
-          "Creates a pathway through the trabecular meshwork via a 1.5 mm self-sealing micro-incision so fluid can reach Schlemm's canal.",
+          "Creates a pathway through the trabecular meshwork via a 1.5 mm self-sealing micro-incision so aqueous fluid can reach Schlemm's canal.",
         illustration: "/images/migs/mnemonic-bypass.png",
         alt: "Bypass mnemonic illustration showing a micro-channel through the meshwork",
       },
@@ -257,7 +256,7 @@ export const siteData = {
         step: "Step 03",
         title: "Maintain",
         description:
-          "Flexible implants scaffold Schlemm's canal open to support ongoing outflow and preserve future glaucoma treatment options.",
+          "Flexible implants scaffold Schlemm's canal open over 90° to maintain steady outflow and preserve future glaucoma treatment options.",
         illustration: "/images/migs/mnemonic-maintain.png",
         alt: "Maintain mnemonic illustration showing a curved canal micro-scaffold",
       },
@@ -265,18 +264,18 @@ export const siteData = {
   },
 
   whyClinicHub: {
-    eyebrow: "WHY DR. CYRES K. MEHTA",
-    heading: "Minimally Invasive Care, Recovery Measured In Days",
-    bannerImage: "/images/migs/eye-exam-oct.jpg",
-    bannerAlt: "Patient undergoing OCT and gonioscopy assessment at Dr. Cyres K. Mehta Eye Centre",
+    eyebrow: "WHY MIGS FOR GLAUCOMA",
+    heading: "Lower Eye Pressure, Fewer Drops, Recovery In Days",
+    bannerImage: "/images/migs/banner-why-migs-calm.jpg",
+    bannerAlt: "Calm slate-teal dawn horizon symbolizing clarity of vision",
     cards: {
       awardDoctors: {
         title: "Pioneer in Glaucoma & MIGS",
         description:
-          "Recipient of the Parsi Ratna Award, British Ophthalmic Excellence Award & AIOS International Hero honor — combining gonioscopy, OCT imaging, and 50,000+ procedures.",
+          "Gold Medalist of the International Council of Glaucoma Surgeons (Switzerland) — specializing in MIGS, non-penetrating glaucoma surgery, canaloplasty, and SLT Nano laser.",
         featuredDoctor: {
           name: "Dr. Cyres K. Mehta",
-          role: "Surgical Chief · 50,000+ Procedures",
+          role: "Glaucoma & MIGS Pioneer",
           avatar:
             "https://cyreseye.com/wp-content/uploads/2026/02/dr-scaled-1.jpeg",
         },
@@ -284,27 +283,27 @@ export const siteData = {
       easyBooking: {
         title: "Same-Day Procedure & Fast Recovery",
         description:
-          "Performed under local anaesthetic in 15–20 minutes — standalone or combined with 4D Phaco Alcon Unity™ robotic cataract surgery — with light routine resuming within Week 1.",
+          "Performed under local anaesthetic in 15–20 minutes through a self-sealing 1.5 mm micro-incision — standalone or alongside cataract surgery — with routine activity resuming within days.",
         mockup: {
-          dialogTitle: "Schedule MIGS Assessment",
-          dialogSubtitle: "Colaba, Mumbai · Gonioscopy & OCT evaluation",
+          dialogTitle: "Schedule Glaucoma Assessment",
+          dialogSubtitle: "Colaba, Mumbai · IOP, OCT & Gonioscopy",
           dateValue: "Today",
           timeValue: "10:30 AM",
-          confirmLabel: "Book Consultation",
+          confirmLabel: "Book Glaucoma Consult",
           cancelLabel: "Cancel",
           calendarMonth: "April 2026",
           selectedDay: 12,
         },
       },
       insurance: {
-        title: "Reimbursement Documentation",
+        title: "Preserves Future Options",
         description:
-          "We do not have a cashless facility, so fees are settled directly — and we provide full surgical notes, invoices, and implant details for insurer reimbursement.",
+          "Because MIGS works from inside the eye and leaves the conjunctiva and sclera intact, future glaucoma treatments remain open if ever needed.",
         notification: {
-          title: "Claim Paperwork Included",
-          time: "Direct billing",
+          title: "Anatomy Preserved",
+          time: "Internal approach",
           message:
-            "Surgical notes, invoices & implant details provided for reimbursement…",
+            "Outer eye wall remains untouched — keeping all future options open…",
         },
       },
     },
@@ -353,8 +352,8 @@ export const siteData = {
   },
 
   testimonials: {
-    eyebrow: "THE EVIDENCE",
-    heading: "What Published Clinical Trials Show",
+    eyebrow: "CLINICAL GLAUCOMA EVIDENCE",
+    heading: "What Published MIGS Trials Show",
     items: [
       {
         stat: "7.0 mmHg",
@@ -375,21 +374,21 @@ export const siteData = {
           "“59% of Hydrus® Microstent patients remained medication-free at five years in long-term HORIZON data, with serious adverse-event rates comparable to cataract surgery alone.”",
         author: "Hydrus® Microstent",
         department: "5-Year HORIZON Data",
-        image: "/images/migs/eye-anatomy-outflow.jpg",
-        alt: "Hydrus Microstent natural aqueous outflow visualization",
-        fit: "cover",
-        bgClass: "bg-[#09292B]",
+        image: "/images/migs/img4.jpeg",
+        alt: "Hydrus Microstent curved nitinol canal scaffold",
+        fit: "contain",
+        bgClass: "bg-[#F7FAFA]",
       },
       {
         stat: "55%",
         statLabel: "Less Further Glaucoma Surgery",
         quote:
-          "“55% relative reduction in further glaucoma surgery at five years with Hydrus® (2.4% vs 5.3%). Because MIGS preserves the outer wall of the eye, future options stay open if ever needed.”",
+          "“55% relative reduction in further glaucoma surgery at five years with Hydrus® (2.4% vs 5.3%). Because MIGS preserves the outer wall of the eye, future glaucoma options stay open if ever needed.”",
         author: "Natural Outflow",
         department: "Anatomy Preserved",
         image:
-          "https://cyreseye.com/wp-content/uploads/2026/02/Next-generation-robotic-cataract-surgery-in-Mumbai.png",
-        alt: "Next-generation robotic cataract and glaucoma microsurgery in Mumbai",
+          "https://cyreseye.com/wp-content/uploads/2026/01/Glaucoma-Management-1.webp",
+        alt: "Glaucoma management and long-term optic nerve preservation",
         fit: "cover",
         bgClass: "bg-[#F2F5F5]",
       },
@@ -397,161 +396,64 @@ export const siteData = {
   },
 
   videos: {
-    eyebrow: "WATCH & LEARN",
-    heading: "Dr. Cyres K. Mehta On YouTube",
+    eyebrow: "WATCH & UNDERSTAND GLAUCOMA",
+    heading: "Glaucoma & MIGS Videos By Dr. Cyres K. Mehta",
     subtitle:
-      "Watch Dr. Cyres explain MIGS microstents, 4D Phaco robotic cataract surgery, SMILE vision correction, and real patient journeys.",
+      "Watch Dr. Cyres explain how MIGS microstents lower eye pressure, when glaucoma surgery is needed, and how to protect your optic nerve.",
     channelUrl: "https://youtube.com/@drcyresmehtaeyecentre",
-    channelCtaLabel: "Visit @drcyresmehtaeyecentre on YouTube",
-    categories: [
-      "MIGS & Glaucoma",
-      "Cataract & 4D Phaco",
-      "Patient Stories",
-      "SMILE & LASIK",
-      "Clinic & Awards",
-      "All",
-    ],
+    channelCtaLabel: "Watch More Glaucoma Videos on YouTube",
+    categories: ["All Glaucoma", "MIGS & Microstents", "Glaucoma Education"],
     items: [
-      // MIGS & Glaucoma
       {
         videoId: "x-4oyNOC5HE",
-        title: "Glaucoma Surgery Has Changed! What is MIGS? | Explained by Dr Cyres Mehta",
-        category: "MIGS & Glaucoma",
-      },
-      {
-        videoId: "OcRLCdMmHC0",
-        title: "Glaucoma Treatment Explained: Eye Drops, Side Effects & When Surgery Is Needed",
-        category: "MIGS & Glaucoma",
-      },
-      {
-        videoId: "JY-kgtiw22k",
-        title: "Glaucoma: The Silent Threat to Your Vision - What You Need to Know!",
-        category: "MIGS & Glaucoma",
+        title:
+          "Glaucoma Surgery Has Changed! What is MIGS? | Explained by Dr Cyres Mehta",
+        category: "MIGS & Microstents",
       },
       {
         videoId: "rME6-JPhLZc",
-        title: "Discover how the tiny iStent can make a big difference in glaucoma management",
-        category: "MIGS & Glaucoma",
+        title:
+          "Discover How the Tiny iStent Can Make a Big Difference in Glaucoma Management",
+        category: "MIGS & Microstents",
       },
       {
         videoId: "86VU1KByQnU",
         title: "Tired of Glaucoma Eye Drops? Discover MIGS",
-        category: "MIGS & Glaucoma",
+        category: "MIGS & Microstents",
       },
       {
         videoId: "q1xFHTWDiT4",
-        title: "Tiny device. Big impact. (MIGS / iStent)",
-        category: "MIGS & Glaucoma",
-      },
-      // Cataract & 4D Phaco
-      {
-        videoId: "Fci9Gkujocg",
-        title: "Alcon’s Unity Platform with 4D Phaco Technology for Cataract Surgery",
-        category: "Cataract & 4D Phaco",
+        title: "Tiny Device. Big Impact. — MIGS Microstent Explained",
+        category: "MIGS & Microstents",
       },
       {
-        videoId: "LA7SKjWrZDM",
-        title: "Mumbai’s First AI Unity 4D Laser Cataract Surgery System",
-        category: "Cataract & 4D Phaco",
+        videoId: "OcRLCdMmHC0",
+        title:
+          "Glaucoma Treatment Explained: Eye Drops, Side Effects & When Surgery Is Needed",
+        category: "Glaucoma Education",
       },
       {
-        videoId: "_RPv-YgZ8ho",
-        title: "Best Cataract Surgery & Lens Options Explained for Clear Vision",
-        category: "Cataract & 4D Phaco",
+        videoId: "JY-kgtiw22k",
+        title:
+          "Glaucoma: The Silent Threat to Your Vision — What You Need to Know",
+        category: "Glaucoma Education",
       },
       {
-        videoId: "GZj1kjeQIvg",
-        title: "Robotic Cataract Surgery in India | Choose Tech Over Price",
-        category: "Cataract & 4D Phaco",
-      },
-      {
-        videoId: "ESlYFazGrtA",
-        title: "The Evolution and Latest Technology in Cataract Surgery",
-        category: "Cataract & 4D Phaco",
-      },
-      {
-        videoId: "X-I8G6q1cYI",
-        title: "Revolutionary Digital Microscope with 3D Glasses — First in India",
-        category: "Cataract & 4D Phaco",
-      },
-      // Patient Stories
-      {
-        videoId: "2y1aRPrXLZs",
-        title: "Her Words, Her Journey — Patient Experience with Dr Cyres Mehta",
-        category: "Patient Stories",
-      },
-      {
-        videoId: "AM4HU8uDpF0",
-        title: "Ranveer Allahbadia Shares His Laser Vision Correction Experience",
-        category: "Patient Stories",
-      },
-      {
-        videoId: "QeWV07HnVn0",
-        title: "Dr Tanushree Pandya (Mrs India) Says Goodbye to Specs with SMILE",
-        category: "Patient Stories",
-      },
-      {
-        videoId: "1O19MtJ3zR4",
-        title: "Dr. Cyres Mehta Selected SMILE for His Son Bezan’s Vision Correction",
-        category: "Patient Stories",
-      },
-      {
-        videoId: "DEVyTn2UNzs",
-        title: "Real Patient Reviews | Dr. Cyres Mehta",
-        category: "Patient Stories",
-      },
-      {
-        videoId: "c38mBP-tZ-k",
-        title: "Lens Replacement Review: Painless Surgery in Just 10 Minutes",
-        category: "Patient Stories",
-      },
-      // SMILE & LASIK
-      {
-        videoId: "DHCbHV_EIik",
-        title: "SMILE vs LASIK: The Preferred Choice of Commercial & Fighter Jet Pilots",
-        category: "SMILE & LASIK",
-      },
-      {
-        videoId: "EZB3ZvfNTsg",
-        title: "Why SMILE Laser Surgery Is Better Than LASIK — Key Advantages",
-        category: "SMILE & LASIK",
-      },
-      {
-        videoId: "QRi0h8okXvA",
-        title: "Understanding the ICL Procedure: A Vision Correction Breakthrough",
-        category: "SMILE & LASIK",
-      },
-      // Clinic & Awards
-      {
-        videoId: "HN-pswPQ-WE",
-        title: "The Story Behind CYRES: The Education of an Ophthalmologist",
-        category: "Clinic & Awards",
-      },
-      {
-        videoId: "EGVKpVhhUw4",
-        title: "World-Class Eye Care with Dr Cyres Mehta | Latest Tech, Trusted Expertise",
-        category: "Clinic & Awards",
-      },
-      {
-        videoId: "0piCOntePng",
-        title: "International Hero of Indian Ophthalmology Award",
-        category: "Clinic & Awards",
-      },
-      {
-        videoId: "-6C329_Jp_c",
-        title: "17th Annual Surgical Camp | Mumbai Police Free Cataract Surgery",
-        category: "Clinic & Awards",
+        videoId: "3QqaeaBV8Gg",
+        title:
+          "काला मोतिया (Glaucoma) Awareness: Why Eye Pressure Checks Matter (Hindi)",
+        category: "Glaucoma Education",
       },
     ] as YouTubeVideoItem[],
   },
 
   faq: {
-    eyebrow: "QUESTIONS",
+    eyebrow: "GLAUCOMA & MIGS FAQ",
     heading: "Questions We Are Asked Most",
     ctaCard: {
-      heading: "Book a consultation",
+      heading: "Book a glaucoma consultation",
       subtitle:
-        "Gonioscopy and OCT imaging at our Colaba, Mumbai centre help Dr. Cyres decide whether MIGS is right for you.",
+        "Gonioscopy, IOP readings, and OCT imaging at our Colaba, Mumbai centre help Dr. Cyres decide whether MIGS is right for your eyes.",
       buttonLabel: "Book a Visit",
       buttonHref: "/visit-us",
     },
@@ -591,17 +493,12 @@ export const siteData = {
         answer:
           "Yes. Both implants can be considered in an eye that already has a lens implant, when clinically appropriate.",
       },
-      {
-        question: "Is MIGS covered by insurance? Do you offer cashless?",
-        answer:
-          "We do not have a cashless facility, so the cost is settled with us directly. What we do provide is the complete paperwork you need to claim afterwards — surgical notes, invoices and implant details — so you can file for reimbursement with your insurer.",
-      },
     ] as FaqItem[],
   },
 
   footer: {
-    ctaHeading: "Lower Eye Pressure With Recovery Measured In Days",
-    ctaButtonLabel: "Book a Consultation",
+    ctaHeading: "Protect Your Optic Nerve With Modern Glaucoma Care",
+    ctaButtonLabel: "Book a Glaucoma Consult",
     ctaButtonHref: "/visit-us",
     columns: [
       {
@@ -614,11 +511,11 @@ export const siteData = {
         ],
       },
       {
-        heading: "Eye Centre",
+        heading: "Glaucoma Care",
         links: [
           { label: "MIGS Glaucoma Surgery", href: "/" },
+          { label: "Glaucoma Videos", href: "/#videos" },
           { label: "Book Consultation", href: "/visit-us" },
-          { label: "Official Website", href: "https://cyreseye.com/" },
           { label: "Privacy Policy", href: "/privacy-policy" },
         ],
       },
@@ -628,12 +525,12 @@ export const siteData = {
           { label: "Call +91 98198 50971", href: "tel:+919819850971" },
           { label: "022-22040711", href: "tel:+912222040711" },
           { label: "cyresmehta@yahoo.com", href: "mailto:cyresmehta@yahoo.com" },
-          { label: "Patient FAQs", href: "/#faq" },
+          { label: "Glaucoma FAQs", href: "/#faq" },
         ],
       },
     ] as FooterColumn[],
     trustLabel:
-      "Consultant to Maharashtra Police since 2003 · 70+ free surgeries annually",
+      "Consultant to Maharashtra Police since 2003 · Free glaucoma & eye care camps",
     trustBadges: [
       {
         name: "Mumbai Police Free Cataract & Glaucoma Initiative",
@@ -667,15 +564,14 @@ export const siteData = {
 
   visitUs: {
     pageTitle:
-      "Book a MIGS Consultation | Dr. Cyres K. Mehta’s International Eye Centre",
+      "Book a Glaucoma & MIGS Consultation | Dr. Cyres K. Mehta’s International Eye Centre",
     hero: {
-      heading: "Book Your MIGS Glaucoma Consultation",
+      heading: "Book Your Glaucoma & MIGS Consultation",
       subtitle:
-        "Call us on +91 98198 50971 or fill out the form to schedule your gonioscopy and OCT assessment in Colaba, Mumbai.",
-      backgroundImage:
-        "https://cyreseye.com/wp-content/uploads/2025/08/post-img1.jpg",
+        "Call us on +91 98198 50971 or fill out the form to schedule your IOP, OCT, and gonioscopy suitability assessment in Colaba, Mumbai.",
+      backgroundImage: "/images/migs/glaucoma-hero-editorial.jpg",
       backgroundAlt:
-        "Dr. Cyres K. Mehta’s International Eye Centre clinical care",
+        "Indian ophthalmologist consulting with patient in sunlit clinic room",
       form: {
         fullNameLabel: "Full name *",
         fullNamePlaceholder: "Jane Smith",
@@ -684,18 +580,16 @@ export const siteData = {
         phoneLabel: "Phone Number *",
         phonePlaceholder: "+91 98198 50971",
         dateLabel: "Preferred Date *",
-        serviceLabel: "Select Eye Care Service",
+        serviceLabel: "Select Glaucoma Consultation Type",
         servicePlaceholder: "Select…",
         services: [
-          "MIGS (Glaucoma Microstent)",
-          "4D Phaco Alcon Unity™ Robotic Cataract Surgery",
-          "Glaucoma Management (SLT Nano / NPGS)",
-          "ReLEx SMILE",
-          "Advanced LASIK & Contoura",
-          "Keratoconus & C3R",
-          "Corneal Transplants (DSAEK/DMEK)",
-          "Vitreoretinal Services",
-          "Pediatric Eye Diseases",
+          "MIGS — Hydrus® Microstent Assessment",
+          "MIGS — iStent inject® W Assessment",
+          "Comprehensive Glaucoma Evaluation (IOP, OCT & Gonioscopy)",
+          "SLT Nano Laser for Glaucoma",
+          "Non-Penetrating Glaucoma Surgery / Canaloplasty",
+          "Combined MIGS + Cataract Assessment",
+          "Glaucoma Second Opinion / Follow-Up",
         ],
         submitLabel: "Submit",
       },
@@ -711,9 +605,9 @@ export const siteData = {
       eyebrow: "COLABA, MUMBAI",
       heading: "Dr. Cyres K. Mehta’s International Eye Centre",
       image:
-        "https://cyreseye.com/wp-content/uploads/2026/02/Dr.-Cyres-Mehtas-gold-medal-award.png",
+        "https://cyreseye.com/wp-content/uploads/2026/02/WhatsApp-Image-2026-02-01-at-1.42.49-PM-1-947x710.jpeg",
       imageAlt:
-        "Dr. Cyres K. Mehta’s International Eye Centre — Gold Medal Awardee",
+        "Dr. Cyres K. Mehta’s International Eye Centre, Colaba, Mumbai",
       mapsLabel: "See on maps",
       mapsHref:
         "https://maps.google.com/?q=Dr.+Cyres+Mehta+International+Eye+Centre+Colaba+Mumbai",

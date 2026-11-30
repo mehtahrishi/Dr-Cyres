@@ -10,10 +10,9 @@ export function VideosSection() {
   const categories = siteData.videos.categories;
   const [activeCategory, setActiveCategory] = useState<string>(categories[0]);
 
-  const filteredVideos =
-    activeCategory === "All"
-      ? siteData.videos.items
-      : siteData.videos.items.filter((v) => v.category === activeCategory);
+  const filteredVideos = activeCategory.startsWith("All")
+    ? siteData.videos.items
+    : siteData.videos.items.filter((v) => v.category === activeCategory);
 
   return (
     <section

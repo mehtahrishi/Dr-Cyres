@@ -27,13 +27,13 @@ export function WhyClinicHubSection() {
         className="relative w-full rounded-[25px] overflow-hidden pt-[60px] pb-[80px] lg:pb-[100px] px-[20px] sm:px-[40px] lg:px-[60px]"
         style={{
           background:
-            "linear-gradient(180deg, rgb(168, 186, 189) 41%, rgb(9, 41, 43) 92%)",
+            "linear-gradient(180deg, rgb(92, 118, 121) 38%, rgb(9, 41, 43) 90%)",
         }}
       >
         {/* Top Full-Width Lifestyle Banner Seamlessly Masked Into Gradient */}
         <div
           aria-hidden="true"
-          className="pointer-events-none absolute top-0 left-0 right-0 h-[640px] lg:h-[760px] overflow-hidden"
+          className="pointer-events-none absolute top-0 left-0 right-0 h-[340px] lg:h-[400px] overflow-hidden"
           style={{
             WebkitMaskImage:
               "linear-gradient(to bottom, rgba(0,0,0,1) 42%, rgba(0,0,0,0.65) 70%, rgba(0,0,0,0) 100%)",
@@ -44,7 +44,7 @@ export function WhyClinicHubSection() {
           <img
             src={siteData.whyClinicHub.bannerImage}
             alt={siteData.whyClinicHub.bannerAlt}
-            className="w-full h-full object-cover object-top"
+            className="w-full h-full object-cover object-center"
           />
           <div
             className="absolute inset-0 bg-gradient-to-b from-black/15 via-transparent to-transparent"
@@ -59,7 +59,7 @@ export function WhyClinicHubSection() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, amount: 0.4 }}
             transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
-            className="flex flex-col items-center text-center gap-[12px] max-w-[560px] mb-[260px] sm:mb-[320px] lg:mb-[350px]"
+            className="flex flex-col items-center text-center gap-[12px] max-w-[560px] mb-[36px] sm:mb-[44px]"
           >
             <span className="font-sans text-[14px] font-semibold uppercase tracking-[0.04em] text-white drop-shadow-[0_1px_6px_rgba(0,0,0,0.18)]">
               {siteData.whyClinicHub.eyebrow}

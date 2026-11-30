@@ -11,7 +11,7 @@ export function HeroSection() {
 
   return (
     <section className="w-full p-[8px] bg-white">
-      <div className="relative w-full h-[780px] sm:h-[860px] lg:h-[984px] rounded-[15px] overflow-hidden bg-[#09292B]">
+      <div className="relative w-full h-[540px] sm:h-[600px] lg:h-[660px] rounded-[15px] overflow-hidden bg-[#09292B]">
         {/* Full-bleed background photograph */}
         <motion.img
           initial={{ scale: 1.04, opacity: 0.85 }}
