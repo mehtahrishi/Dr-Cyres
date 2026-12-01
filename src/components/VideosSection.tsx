@@ -28,7 +28,7 @@ export function VideosSection() {
           transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
           className="flex flex-col items-center text-center gap-[12px] max-w-[640px]"
         >
-          <span className="font-sans text-[14px] font-semibold uppercase tracking-[0.04em] text-[#155E63]">
+          <span className="font-sans text-[14px] font-semibold uppercase tracking-[0.04em] text-[#0077B6]">
             {siteData.videos.eyebrow}
           </span>
           <h2 className="font-serif text-[34px] sm:text-[42px] font-normal leading-[50.4px] tracking-[-0.84px] text-black">
@@ -50,8 +50,8 @@ export function VideosSection() {
                 onClick={() => setActiveCategory(cat)}
                 className={`px-[18px] py-[10px] rounded-[10px] font-sans text-[14px] font-medium transition-all duration-200 cursor-pointer ${
                   isActive
-                    ? "bg-[#09292B] text-white shadow-sm"
-                    : "bg-[#EAFFE3] text-[#09292B] hover:bg-[#d8f8cd]"
+                    ? "bg-[#03045E] text-white shadow-sm"
+                    : "bg-[#DFF9FF] text-[#03045E] hover:bg-[#C6F1FC]"
                 }`}
               >
                 {cat}
@@ -78,28 +78,30 @@ export function VideosSection() {
               }}
               className="group flex flex-col text-left gap-[14px] cursor-pointer"
             >
-              {/* Thumbnail Card with Signature Inverted Notch */}
-              <div className="relative w-full aspect-video rounded-[18px] overflow-hidden bg-[#09292B]">
-                <img
-                  src={`https://i.ytimg.com/vi/${video.videoId}/hqdefault.jpg`}
-                  alt={video.title}
-                  loading="lazy"
-                  className="w-full h-full object-cover transition-transform duration-500 ease-out group-hover:scale-105"
-                />
-                <div className="absolute inset-0 bg-black/25 flex items-center justify-center transition-colors duration-300 group-hover:bg-black/15">
-                  <div className="w-[52px] h-[52px] rounded-full bg-black/60 backdrop-blur-[4px] border border-white/30 flex items-center justify-center transition-transform duration-300 group-hover:scale-110">
-                    <Play size={20} className="text-white fill-white ml-[2px]" />
+              {/* Thumbnail Card with Signature Inverted Notch (notch outside overflow-hidden to prevent hover corner bleed) */}
+              <div className="relative w-full aspect-video">
+                <div className="relative w-full h-full rounded-[18px] overflow-hidden bg-[#03045E]">
+                  <img
+                    src={`https://i.ytimg.com/vi/${video.videoId}/hqdefault.jpg`}
+                    alt={video.title}
+                    loading="lazy"
+                    className="w-full h-full object-cover transition-transform duration-500 ease-out group-hover:scale-105"
+                  />
+                  <div className="absolute inset-0 bg-black/25 flex items-center justify-center transition-colors duration-300 group-hover:bg-black/15">
+                    <div className="w-[52px] h-[52px] rounded-full bg-black/60 backdrop-blur-[4px] border border-white/30 flex items-center justify-center transition-transform duration-300 group-hover:scale-110">
+                      <Play size={20} className="text-white fill-white ml-[2px]" />
+                    </div>
                   </div>
                 </div>
                 <InvertedNotch cornerSize={18} className="px-[14px] py-[8px]">
-                  <span className="font-sans text-[12px] font-medium text-[#155E63] whitespace-nowrap">
+                  <span className="font-sans text-[12px] font-medium text-[#0077B6] whitespace-nowrap">
                     {video.category}
                   </span>
                 </InvertedNotch>
               </div>
 
               {/* Video Title */}
-              <h3 className="font-sans text-[16px] sm:text-[17px] font-medium leading-[1.35] text-black group-hover:text-[#155E63] transition-colors line-clamp-2 px-[4px]">
+              <h3 className="font-sans text-[16px] sm:text-[17px] font-medium leading-[1.35] text-black group-hover:text-[#0077B6] transition-colors line-clamp-2 px-[4px]">
                 {video.title}
               </h3>
             </motion.a>
@@ -111,7 +113,7 @@ export function VideosSection() {
           href={siteData.videos.channelUrl}
           target="_blank"
           rel="noopener noreferrer"
-          className="inline-flex items-center gap-[8px] px-[22px] py-[12px] rounded-[12px] bg-[#09292B] text-white font-sans text-[15px] font-medium transition-all duration-200 hover:bg-[#155E63] active:scale-[0.98]"
+          className="inline-flex items-center gap-[8px] px-[22px] py-[12px] rounded-[12px] bg-[#03045E] text-white font-sans text-[15px] font-medium transition-all duration-200 hover:bg-[#0077B6] active:scale-[0.98]"
         >
           <span>{siteData.videos.channelCtaLabel}</span>
           <ExternalLink size={15} />

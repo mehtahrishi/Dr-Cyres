@@ -23,7 +23,7 @@ export function HowItWorksSection() {
         {/* Left Sticky Column: Heading + Vertical Scroll Progress Rail */}
         <div className="lg:sticky lg:top-[130px] flex flex-col items-start gap-[24px]">
           <div className="flex flex-col items-start gap-[12px]">
-            <span className="font-sans text-[14px] font-semibold uppercase tracking-[0.04em] text-[#155E63]">
+            <span className="font-sans text-[14px] font-semibold uppercase tracking-[0.04em] text-[#0077B6]">
               {siteData.howItWorks.eyebrow}
             </span>
             <h2 className="font-serif text-[34px] sm:text-[42px] font-normal leading-[1.2] tracking-[-0.84px] text-black max-w-[440px]">
@@ -36,13 +36,13 @@ export function HowItWorksSection() {
             <div className="w-[2px] bg-black/10 rounded-full overflow-hidden">
               <motion.div
                 style={{ scaleY: progressScaleY }}
-                className="w-full h-full bg-[#155E63] origin-top"
+                className="w-full h-full bg-[#0077B6] origin-top"
               />
             </div>
             <div className="flex flex-col gap-[16px] py-[4px]">
               {siteData.howItWorks.steps.map((step) => (
                 <div key={step.step} className="flex items-center gap-[10px]">
-                  <span className="font-sans text-[12px] font-semibold uppercase tracking-[0.04em] text-[#155E63]">
+                  <span className="font-sans text-[12px] font-semibold uppercase tracking-[0.04em] text-[#0077B6]">
                     {step.step}
                   </span>
                   <span className="font-sans text-[15px] font-medium text-black/75">
@@ -72,13 +72,13 @@ export function HowItWorksSection() {
                   alt={step.alt}
                   width={170}
                   height={170}
-                  className="w-full h-full object-contain transition-transform duration-500 ease-out group-hover:scale-105"
+                  className="w-full h-full object-contain [filter:hue-rotate(28deg)_saturate(1.25)] transition-transform duration-500 ease-out group-hover:scale-105"
                 />
               </div>
 
               {/* Step Copy */}
               <div className="flex flex-col gap-[10px] text-left">
-                <span className="font-sans text-[13px] font-semibold uppercase tracking-[0.04em] text-[#155E63]">
+                <span className="font-sans text-[13px] font-semibold uppercase tracking-[0.04em] text-[#0077B6]">
                   {step.step}
                 </span>
                 <h3 className="font-serif text-[28px] sm:text-[32px] font-normal leading-[1.2] tracking-[-0.02em] text-black">

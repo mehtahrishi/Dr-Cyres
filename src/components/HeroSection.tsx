@@ -11,7 +11,7 @@ export function HeroSection() {
 
   return (
     <section className="w-full p-[8px] bg-white">
-      <div className="relative w-full h-[540px] sm:h-[600px] lg:h-[660px] rounded-[15px] overflow-hidden bg-[#09292B]">
+      <div className="relative w-full h-[540px] sm:h-[600px] lg:h-[660px] rounded-[15px] overflow-hidden bg-[#03045E]">
         {/* Full-bleed background photograph */}
         <motion.img
           initial={{ scale: 1.04, opacity: 0.85 }}
@@ -137,7 +137,7 @@ export function HeroSection() {
               animate={{ scale: 1, opacity: 1 }}
               exit={{ scale: 0.95, opacity: 0 }}
               transition={{ duration: 0.2 }}
-              className="relative w-full max-w-[820px] rounded-[16px] bg-[#09292B] overflow-hidden shadow-2xl border border-white/15"
+              className="relative w-full max-w-[820px] rounded-[16px] bg-[#03045E] overflow-hidden shadow-2xl border border-white/15"
               onClick={(e) => e.stopPropagation()}
             >
               <div className="flex items-center justify-between px-[20px] py-[14px] border-b border-white/10">

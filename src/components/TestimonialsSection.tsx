@@ -35,7 +35,7 @@ export function TestimonialsSection() {
           transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
           className="flex flex-col gap-[12px]"
         >
-          <span className="font-sans text-[14px] font-semibold uppercase tracking-[0.04em] text-[#155E63]">
+          <span className="font-sans text-[14px] font-semibold uppercase tracking-[0.04em] text-[#0077B6]">
             {siteData.testimonials.eyebrow}
           </span>
           <h2 className="font-serif text-[34px] sm:text-[42px] font-normal leading-[50.4px] tracking-[-0.84px] text-black">
@@ -50,9 +50,9 @@ export function TestimonialsSection() {
             onClick={handlePrev}
             disabled={!canPrev}
             aria-label="Previous testimonial"
-            className={`w-[32px] h-[32px] rounded-[4px] bg-[#22A869]/10 flex items-center justify-center text-[#09292B] transition-all duration-200 ${
+            className={`w-[32px] h-[32px] rounded-[4px] bg-[#00B4D8]/10 flex items-center justify-center text-[#03045E] transition-all duration-200 ${
               canPrev
-                ? "cursor-pointer hover:bg-[#22A869]/20 active:scale-95"
+                ? "cursor-pointer hover:bg-[#00B4D8]/20 active:scale-95"
                 : "opacity-35 cursor-not-allowed"
             }`}
           >
@@ -63,9 +63,9 @@ export function TestimonialsSection() {
             onClick={handleNext}
             disabled={!canNext}
             aria-label="Next testimonial"
-            className={`w-[32px] h-[32px] rounded-[4px] bg-[#22A869]/10 flex items-center justify-center text-[#09292B] transition-all duration-200 ${
+            className={`w-[32px] h-[32px] rounded-[4px] bg-[#00B4D8]/10 flex items-center justify-center text-[#03045E] transition-all duration-200 ${
               canNext
-                ? "cursor-pointer hover:bg-[#22A869]/20 active:scale-95"
+                ? "cursor-pointer hover:bg-[#00B4D8]/20 active:scale-95"
                 : "opacity-35 cursor-not-allowed"
             }`}
           >
@@ -102,7 +102,7 @@ export function TestimonialsSection() {
               </div>
 
               {/* Right Pale Mint Details Card */}
-              <div className="relative w-full min-h-[340px] lg:h-[471px] rounded-[14px] bg-[#EAFFE3] p-[28px] sm:p-[32px] flex flex-col justify-between overflow-hidden">
+              <div className="relative w-full min-h-[340px] lg:h-[471px] rounded-[14px] bg-[#DFF9FF] p-[28px] sm:p-[32px] flex flex-col justify-between overflow-hidden">
                 <div className="flex flex-col gap-[24px] pb-[64px]">
                   {/* Stat + Sublabel */}
                   <div className="flex flex-col gap-[4px]">

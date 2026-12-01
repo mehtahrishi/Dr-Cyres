@@ -7,15 +7,15 @@ import { siteData } from "@/data/siteData";
 
 export function Footer() {
   return (
-    <footer className="relative w-full bg-[#09292B] text-white pt-[100px] pb-[60px] px-[24px] lg:px-[60px] overflow-hidden">
+    <footer className="relative w-full bg-[#03045E] text-white pt-[100px] pb-[60px] px-[24px] lg:px-[60px] overflow-hidden">
       {/* Subtle organic decorative dark teal blobs on upper-left */}
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute -top-[120px] -left-[120px] w-[480px] h-[480px] rounded-full bg-[#051F21]/70 blur-[60px]"
+        className="pointer-events-none absolute -top-[120px] -left-[120px] w-[480px] h-[480px] rounded-full bg-[#000137]/70 blur-[60px]"
       />
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute top-[140px] -left-[80px] w-[320px] h-[320px] rounded-full bg-[#155E63]/15 blur-[50px]"
+        className="pointer-events-none absolute top-[140px] -left-[80px] w-[320px] h-[320px] rounded-full bg-[#0077B6]/15 blur-[50px]"
       />
 
       <div className="relative z-10 mx-auto max-w-[1200px] flex flex-col gap-[80px]">

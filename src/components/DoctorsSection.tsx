@@ -22,7 +22,7 @@ export function DoctorsSection() {
           transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
           className="flex flex-col items-center text-center gap-[12px]"
         >
-          <span className="font-sans text-[14px] font-semibold uppercase tracking-[0.04em] text-[#155E63]">
+          <span className="font-sans text-[14px] font-semibold uppercase tracking-[0.04em] text-[#0077B6]">
             {siteData.doctors.eyebrow}
           </span>
           <h2 className="font-serif text-[34px] sm:text-[42px] font-normal leading-[50.4px] tracking-[-0.84px] text-black">
@@ -37,20 +37,24 @@ export function DoctorsSection() {
           {duplicatedDoctors.map((doc, idx) => (
             <div
               key={`${doc.name}-${idx}`}
-              className={`group relative w-[280px] sm:w-[300px] h-[380px] sm:h-[400px] rounded-[10px] overflow-hidden shrink-0 select-none ${
-                doc.bgClass || "bg-[#F2F5F5]"
-              }`}
+              className="group relative w-[280px] sm:w-[300px] h-[380px] sm:h-[400px] shrink-0 select-none"
             >
-              <img
-                src={doc.image}
-                alt={`${doc.name} — ${doc.specialty}`}
-                draggable={false}
-                className={`w-full h-full transition-transform duration-500 ease-out group-hover:scale-105 ${
-                  doc.fit === "contain"
-                    ? "object-contain p-[24px] pb-[84px]"
-                    : "object-cover object-center"
+              <div
+                className={`w-full h-full rounded-[10px] overflow-hidden ${
+                  doc.bgClass || "bg-[#F2F5F5]"
                 }`}
-              />
+              >
+                <img
+                  src={doc.image}
+                  alt={`${doc.name} — ${doc.specialty}`}
+                  draggable={false}
+                  className={`w-full h-full transition-transform duration-500 ease-out group-hover:scale-105 ${
+                    doc.fit === "contain"
+                      ? "object-contain p-[24px] pb-[84px]"
+                      : "object-cover object-center"
+                  }`}
+                />
+              </div>
               <InvertedNotch
                 cornerSize={20}
                 className="px-[18px] py-[12px] min-w-[165px]"

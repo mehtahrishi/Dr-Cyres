@@ -24,7 +24,7 @@ export function MetricsSection() {
             <span className="font-serif text-[44px] lg:text-[50px] font-normal leading-[60px] text-black tracking-[-0.02em]">
               {metric.value}
             </span>
-            <p className="font-sans text-[14px] font-normal leading-[19.6px] text-[#09292B] whitespace-pre-line">
+            <p className="font-sans text-[14px] font-normal leading-[19.6px] text-[#03045E] whitespace-pre-line">
               {metric.label}
             </p>
           </motion.div>

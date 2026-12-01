@@ -184,7 +184,7 @@ export const siteData = {
         column: "left",
         size: "square",
         fit: "contain",
-        bgClass: "bg-[#F3F7F6]",
+        bgClass: "bg-[#F2FAFC]",
       },
       {
         title: "Hydrus® Microstent",
@@ -193,7 +193,7 @@ export const siteData = {
         column: "left",
         size: "square",
         fit: "contain",
-        bgClass: "bg-[#F7FAFA]",
+        bgClass: "bg-[#F5FBFE]",
       },
       {
         title: "Natural Outflow Pathway",
@@ -339,14 +339,14 @@ export const siteData = {
         specialty: "Flexible 90° canal scaffold",
         image: "/images/migs/img4.jpeg",
         fit: "contain",
-        bgClass: "bg-[#F7FAFA]",
+        bgClass: "bg-[#F5FBFE]",
       },
       {
         name: "Device Detail",
         specialty: "Inlet and side outlets",
         image: "/images/migs/processed.png",
         fit: "contain",
-        bgClass: "bg-[#F3F7F6]",
+        bgClass: "bg-[#F2FAFC]",
       },
     ] as DoctorProfile[],
   },
@@ -377,7 +377,7 @@ export const siteData = {
         image: "/images/migs/img4.jpeg",
         alt: "Hydrus Microstent curved nitinol canal scaffold",
         fit: "contain",
-        bgClass: "bg-[#F7FAFA]",
+        bgClass: "bg-[#F5FBFE]",
       },
       {
         stat: "55%",

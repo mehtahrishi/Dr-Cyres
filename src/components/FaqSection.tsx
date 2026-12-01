@@ -30,7 +30,7 @@ export function FaqSection() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, amount: 0.3 }}
           transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
-          className="relative w-full min-h-[380px] lg:min-h-[430px] rounded-[20px] bg-gradient-to-b from-[#F1FFED] to-[#EAFFE3] p-[32px] sm:p-[38px] flex flex-col justify-between overflow-hidden"
+          className="relative w-full min-h-[380px] lg:min-h-[430px] rounded-[20px] bg-gradient-to-b from-[#EFFCFF] to-[#DFF9FF] p-[32px] sm:p-[38px] flex flex-col justify-between overflow-hidden"
         >
           <div className="flex flex-col items-start gap-[20px] pb-[64px]">
             <img
@@ -40,10 +40,10 @@ export function FaqSection() {
               height={59}
               className="w-[59px] h-[59px] object-contain"
             />
-            <h3 className="font-serif text-[30px] sm:text-[32px] font-normal leading-[38.4px] tracking-[-0.02em] text-[#09292B]">
+            <h3 className="font-serif text-[30px] sm:text-[32px] font-normal leading-[38.4px] tracking-[-0.02em] text-[#03045E]">
               {siteData.faq.ctaCard.heading}
             </h3>
-            <p className="font-sans text-[16px] sm:text-[17px] font-normal leading-[1.5] text-[#09292B]/80 max-w-[290px]">
+            <p className="font-sans text-[16px] sm:text-[17px] font-normal leading-[1.5] text-[#03045E]/80 max-w-[290px]">
               {siteData.faq.ctaCard.subtitle}
             </p>
           </div>
@@ -55,7 +55,7 @@ export function FaqSection() {
               className="group inline-flex items-center gap-[12px] font-sans text-[16px] font-medium text-black transition-opacity duration-200 hover:opacity-80"
             >
               <span>{siteData.faq.ctaCard.buttonLabel}</span>
-              <span className="w-[34px] h-[34px] rounded-full bg-[#051F21] text-white flex items-center justify-center transition-transform duration-200 group-hover:translate-x-[2px]">
+              <span className="w-[34px] h-[34px] rounded-full bg-[#000137] text-white flex items-center justify-center transition-transform duration-200 group-hover:translate-x-[2px]">
                 <ChevronRight size={17} />
               </span>
             </Link>
@@ -71,7 +71,7 @@ export function FaqSection() {
             transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
             className="flex flex-col gap-[10px]"
           >
-            <span className="font-sans text-[14px] font-semibold uppercase tracking-[0.04em] text-[#155E63]">
+            <span className="font-sans text-[14px] font-semibold uppercase tracking-[0.04em] text-[#0077B6]">
               {siteData.faq.eyebrow}
             </span>
             <h2 className="font-serif text-[34px] sm:text-[42px] font-normal leading-[50.4px] tracking-[-0.84px] text-black">
@@ -91,10 +91,10 @@ export function FaqSection() {
                     aria-expanded={isOpen}
                     className="w-full flex items-center justify-between gap-[16px] text-left cursor-pointer group"
                   >
-                    <span className="font-sans text-[18px] sm:text-[19px] font-medium leading-[1.35] text-black group-hover:text-[#155E63] transition-colors">
+                    <span className="font-sans text-[18px] sm:text-[19px] font-medium leading-[1.35] text-black group-hover:text-[#0077B6] transition-colors">
                       {item.question}
                     </span>
-                    <span className="w-[24px] h-[24px] rounded-[4px] bg-[#22A869]/10 flex items-center justify-center text-[#155E63] shrink-0 transition-transform duration-300">
+                    <span className="w-[24px] h-[24px] rounded-[4px] bg-[#00B4D8]/10 flex items-center justify-center text-[#0077B6] shrink-0 transition-transform duration-300">
                       <Plus
                         size={15}
                         className={`transition-transform duration-300 ${

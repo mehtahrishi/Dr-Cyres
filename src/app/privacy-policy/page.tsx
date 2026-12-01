@@ -14,14 +14,14 @@ export default function PrivacyPolicyPage() {
         <div className="mx-auto max-w-[820px] flex flex-col gap-[28px]">
           <Link
             href="/"
-            className="inline-flex items-center gap-[8px] font-sans text-[14px] font-medium text-[#155E63] hover:opacity-75 transition-opacity w-fit"
+            className="inline-flex items-center gap-[8px] font-sans text-[14px] font-medium text-[#0077B6] hover:opacity-75 transition-opacity w-fit"
           >
             <ArrowLeft size={16} />
             Back to Homepage
           </Link>
 
           <div className="flex flex-col gap-[10px]">
-            <span className="font-sans text-[14px] font-semibold uppercase tracking-[0.04em] text-[#155E63]">
+            <span className="font-sans text-[14px] font-semibold uppercase tracking-[0.04em] text-[#0077B6]">
               LEGAL
             </span>
             <h1 className="font-serif text-[36px] sm:text-[42px] font-normal leading-[1.2] tracking-[-0.84px] text-black">

@@ -3,11 +3,11 @@
 @theme inline {
   --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
   --font-serif: "Lora", ui-serif, Georgia, serif;
-  --color-deep-teal: #09292b;
-  --color-darkest-teal: #051f21;
-  --color-accent-teal: #155e63;
-  --color-mint-1: #eaffe3;
-  --color-mint-2: #f1ffed;
+  --color-deep-teal: #03045e;
+  --color-darkest-teal: #000137;
+  --color-accent-teal: #0077b6;
+  --color-mint-1: #dff9ff;
+  --color-mint-2: #effcff;
   --color-star-gold: #ffd942;
 }
 

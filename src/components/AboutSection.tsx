@@ -33,11 +33,11 @@ export function AboutSection() {
 
   return (
     <section id="about" className="w-full p-[8px] bg-white">
-      <div className="w-full bg-[#09292B] rounded-[25px] overflow-hidden">
+      <div className="w-full bg-[#03045E] rounded-[25px] overflow-hidden">
         {/* Top Half: Word-by-Word Scroll Reveal Editorial Statement */}
         <div
           ref={statementRef}
-          className="px-[24px] sm:px-[48px] lg:px-[60px] py-[90px] lg:py-[130px] flex items-center justify-center"
+          className="px-[24px] sm:px-[48px] lg:px-[60px] pt-[72px] pb-[24px] lg:pt-[96px] lg:pb-[32px] flex items-center justify-center"
         >
           <p className="mx-auto max-w-[920px] text-center font-serif text-[26px] sm:text-[34px] lg:text-[40px] font-normal leading-[1.3] text-white">
             {words.map((word, idx) => {
@@ -55,11 +55,8 @@ export function AboutSection() {
           </p>
         </div>
 
-        {/* Full-Width Subtle Divider */}
-        <div className="w-full h-[1px] bg-white/10" />
-
-        {/* Bottom Half: Circular Orbit of 6 Lifestyle Photos Around Centered H2 */}
-        <div className="relative px-[24px] py-[110px] sm:py-[140px] lg:py-[180px] min-h-[600px] md:min-h-[740px] lg:min-h-[860px] flex items-center justify-center overflow-hidden">
+        {/* Bottom Half: Circular Orbit of 6 Photos Around Centered H2 */}
+        <div className="relative px-[24px] py-[48px] sm:py-[64px] lg:py-[72px] min-h-[560px] md:min-h-[700px] lg:min-h-[790px] flex items-center justify-center overflow-hidden">
           {/* Desktop / Tablet Circular Orbit Ring */}
           <div
             aria-hidden="true"

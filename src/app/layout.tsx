@@ -29,7 +29,7 @@ export default function RootLayout({
           rel="stylesheet"
         />
       </head>
-      <body className="font-sans antialiased bg-white text-black selection:bg-[#155E63] selection:text-white">
+      <body className="font-sans antialiased bg-white text-black selection:bg-[#0077B6] selection:text-white">
         {children}
       </body>
     </html>

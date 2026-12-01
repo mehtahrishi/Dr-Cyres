@@ -41,7 +41,7 @@ export default function VisitUsPage() {
 
       {/* 1. Hero & Glassmorphic Booking Form Section */}
       <section className="w-full p-[8px] bg-white">
-        <div className="relative w-full min-h-[640px] lg:min-h-[680px] rounded-[15px] overflow-hidden bg-[#09292B] flex items-end justify-center pt-[120px] lg:pt-[130px] pb-[44px] lg:pb-[52px] px-[20px] sm:px-[40px] lg:px-[52px]">
+        <div className="relative w-full min-h-[640px] lg:min-h-[680px] rounded-[15px] overflow-hidden bg-[#03045E] flex items-end justify-center pt-[120px] lg:pt-[130px] pb-[44px] lg:pb-[52px] px-[20px] sm:px-[40px] lg:px-[52px]">
           {/* Full-bleed consultation photo */}
           <motion.img
             initial={{ scale: 1.04, opacity: 0.85 }}
@@ -117,7 +117,7 @@ export default function VisitUsPage() {
                     animate={{ opacity: 1, scale: 1 }}
                     className="py-[28px] flex flex-col items-center text-center gap-[14px]"
                   >
-                    <div className="w-[48px] h-[48px] rounded-full bg-white text-[#09292B] flex items-center justify-center">
+                    <div className="w-[48px] h-[48px] rounded-full bg-white text-[#03045E] flex items-center justify-center">
                       <CheckCircle2 size={26} />
                     </div>
                     <h2 className="font-serif text-[26px] font-normal text-white">
@@ -141,7 +141,7 @@ export default function VisitUsPage() {
                         setPreferredDate("");
                         setService("");
                       }}
-                      className="mt-[6px] w-full h-[42px] bg-white text-[#09292B] font-sans text-[14px] font-semibold rounded-[8px] cursor-pointer hover:bg-white/90 transition-colors"
+                      className="mt-[6px] w-full h-[42px] bg-white text-[#03045E] font-sans text-[14px] font-semibold rounded-[8px] cursor-pointer hover:bg-white/90 transition-colors"
                     >
                       Book Another Visit
                     </button>
@@ -256,7 +256,7 @@ export default function VisitUsPage() {
                           <option
                             value=""
                             disabled
-                            className="bg-[#09292B] text-white/60"
+                            className="bg-[#03045E] text-white/60"
                           >
                             {hero.form.servicePlaceholder}
                           </option>
@@ -264,7 +264,7 @@ export default function VisitUsPage() {
                             <option
                               key={opt}
                               value={opt}
-                              className="bg-[#09292B] text-white"
+                              className="bg-[#03045E] text-white"
                             >
                               {opt}
                             </option>
@@ -280,7 +280,7 @@ export default function VisitUsPage() {
                     {/* Row 4: Full-Width White Submit Button */}
                     <button
                       type="submit"
-                      className="w-full h-[42px] bg-white text-[#09292B] font-sans text-[14px] font-semibold leading-[16.8px] rounded-[8px] cursor-pointer transition-all duration-200 hover:bg-white/90 active:scale-[0.99]"
+                      className="w-full h-[42px] bg-white text-[#03045E] font-sans text-[14px] font-semibold leading-[16.8px] rounded-[8px] cursor-pointer transition-all duration-200 hover:bg-white/90 active:scale-[0.99]"
                     >
                       {hero.form.submitLabel}
                     </button>
@@ -341,7 +341,7 @@ export default function VisitUsPage() {
                 className="group inline-flex items-center gap-[15px] font-sans text-[18px] sm:text-[20px] font-medium leading-[24px] tracking-[-0.4px] text-black"
               >
                 <span>{location.mapsLabel}</span>
-                <span className="w-[36px] h-[36px] rounded-full bg-[#09292B] text-white flex items-center justify-center transition-transform duration-200 group-hover:translate-x-[3px]">
+                <span className="w-[36px] h-[36px] rounded-full bg-[#03045E] text-white flex items-center justify-center transition-transform duration-200 group-hover:translate-x-[3px]">
                   <ChevronRight size={18} />
                 </span>
               </a>
@@ -362,7 +362,7 @@ export default function VisitUsPage() {
           >
             {/* Header Stack */}
             <div className="flex flex-col items-start gap-[10px]">
-              <span className="font-sans text-[14px] font-semibold leading-[16.8px] uppercase text-[#155E63]">
+              <span className="font-sans text-[14px] font-semibold leading-[16.8px] uppercase text-[#0077B6]">
                 {location.eyebrow}
               </span>
               <h2 className="font-serif text-[34px] sm:text-[42px] font-normal leading-[50.4px] tracking-[-0.84px] capitalize text-black">
@@ -409,7 +409,7 @@ export default function VisitUsPage() {
             transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
             className="w-full lg:max-w-[500px] flex flex-col items-start gap-[10px]"
           >
-            <span className="font-sans text-[14px] font-semibold leading-[16.8px] uppercase text-[#155E63]">
+            <span className="font-sans text-[14px] font-semibold leading-[16.8px] uppercase text-[#0077B6]">
               {siteData.faq.eyebrow}
             </span>
             <h2 className="font-serif text-[34px] sm:text-[42px] font-normal leading-[50.4px] tracking-[-0.84px] capitalize text-black">
@@ -424,7 +424,7 @@ export default function VisitUsPage() {
               return (
                 <div
                   key={item.question}
-                  className="py-[20px] border-b border-[#09292B]/10 flex flex-col"
+                  className="py-[20px] border-b border-[#03045E]/10 flex flex-col"
                 >
                   <button
                     type="button"
@@ -432,10 +432,10 @@ export default function VisitUsPage() {
                     aria-expanded={isOpen}
                     className="w-full flex items-center justify-between gap-[10px] text-left cursor-pointer group"
                   >
-                    <span className="font-sans text-[18px] font-medium leading-[21.6px] tracking-[-0.36px] text-black group-hover:text-[#155E63] transition-colors">
+                    <span className="font-sans text-[18px] font-medium leading-[21.6px] tracking-[-0.36px] text-black group-hover:text-[#0077B6] transition-colors">
                       {item.question}
                     </span>
-                    <span className="w-[25px] h-[25px] rounded-[5px] bg-[#22A869]/10 flex items-center justify-center text-[#09292B] shrink-0">
+                    <span className="w-[25px] h-[25px] rounded-[5px] bg-[#00B4D8]/10 flex items-center justify-center text-[#03045E] shrink-0">
                       <Plus
                         size={15}
                         className={`transition-transform duration-300 ${

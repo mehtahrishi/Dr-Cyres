@@ -26,17 +26,25 @@ function SpecialtyCard({
   return (
     <motion.div
       style={{ rotate, x, y }}
-      className={`group relative overflow-hidden rounded-[20px] h-[200px] ${
-        item.bgClass || "bg-[#F5F7F7]"
-      } ${item.size === "wide" ? "col-span-2" : "col-span-1"}`}
+      className={`group relative h-[200px] ${
+        item.size === "wide" ? "col-span-2" : "col-span-1"
+      }`}
     >
-      <img
-        src={item.image}
-        alt={item.alt}
-        className={`w-full h-full transition-transform duration-500 ease-out group-hover:scale-105 ${
-          item.fit === "contain" ? "object-contain p-[18px] pb-[42px]" : "object-cover"
+      <div
+        className={`w-full h-full overflow-hidden rounded-[20px] ${
+          item.bgClass || "bg-[#F5F7F7]"
         }`}
-      />
+      >
+        <img
+          src={item.image}
+          alt={item.alt}
+          className={`w-full h-full transition-transform duration-500 ease-out group-hover:scale-105 ${
+            item.fit === "contain"
+              ? "object-contain p-[18px] pb-[42px]"
+              : "object-cover"
+          }`}
+        />
+      </div>
       <InvertedNotch
         cornerSize={22}
         className="px-[16px] py-[10px]"
@@ -77,7 +85,7 @@ export function ExpertiseSection() {
           transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
           className="flex flex-col items-center text-center gap-[12px]"
         >
-          <span className="font-sans text-[14px] font-semibold uppercase tracking-[0.04em] text-[#155E63]">
+          <span className="font-sans text-[14px] font-semibold uppercase tracking-[0.04em] text-[#0077B6]">
             {siteData.expertise.eyebrow}
           </span>
           <h2 className="font-serif text-[34px] sm:text-[42px] font-normal leading-[50.4px] tracking-[-0.84px] text-black">
@@ -121,7 +129,7 @@ export function ExpertiseSection() {
             whileInView={{ opacity: 1, scale: 1 }}
             viewport={{ once: true, amount: 0.3 }}
             transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
-            className="rounded-[20px] bg-gradient-to-b from-[#F1FFED] to-[#EAFFE3] px-[28px] py-[44px] flex flex-col items-center justify-center text-center gap-[24px] min-h-[340px] lg:min-h-[415px]"
+            className="rounded-[20px] bg-gradient-to-b from-[#EFFCFF] to-[#DFF9FF] px-[28px] py-[44px] flex flex-col items-center justify-center text-center gap-[24px] min-h-[340px] lg:min-h-[415px]"
           >
             <img
               src={siteData.brand.crossMark}
