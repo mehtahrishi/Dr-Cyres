@@ -10,6 +10,7 @@ import { DoctorsSection } from "@/components/DoctorsSection";
 import { TestimonialsSection } from "@/components/TestimonialsSection";
 import { VideosSection } from "@/components/VideosSection";
 import { FaqSection } from "@/components/FaqSection";
+import { MigsVideoBannerSection } from "@/components/MigsVideoBannerSection";
 import { Footer } from "@/components/Footer";
 
 export default function HomePage() {
@@ -26,6 +27,7 @@ export default function HomePage() {
       <TestimonialsSection />
       <VideosSection />
       <FaqSection />
+      <MigsVideoBannerSection />
       <Footer />
     </main>
   );

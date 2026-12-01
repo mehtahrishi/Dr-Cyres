@@ -32,14 +32,14 @@ export function AboutSection() {
   const orbitImages = siteData.about.orbitImages;
 
   return (
-    <section id="about" className="w-full p-[8px] bg-white">
-      <div className="w-full bg-[#03045E] rounded-[25px] overflow-hidden">
+    <section id="about" className="w-full bg-[#03045E]">
+      <div className="w-full bg-[#03045E] overflow-hidden">
         {/* Top Half: Word-by-Word Scroll Reveal Editorial Statement */}
         <div
           ref={statementRef}
-          className="px-[24px] sm:px-[48px] lg:px-[60px] pt-[72px] pb-[24px] lg:pt-[96px] lg:pb-[32px] flex items-center justify-center"
+          className="px-[20px] sm:px-[48px] lg:px-[60px] pt-[52px] pb-[20px] lg:pt-[96px] lg:pb-[32px] flex items-center justify-center"
         >
-          <p className="mx-auto max-w-[920px] text-center font-serif text-[26px] sm:text-[34px] lg:text-[40px] font-normal leading-[1.3] text-white">
+          <p className="mx-auto max-w-[920px] text-center font-serif text-[22px] sm:text-[32px] lg:text-[40px] font-normal leading-[1.35] text-white">
             {words.map((word, idx) => {
               const start = idx / words.length;
               const end = Math.min(1, start + 1 / words.length + 0.08);
@@ -56,7 +56,7 @@ export function AboutSection() {
         </div>
 
         {/* Bottom Half: Circular Orbit of 6 Photos Around Centered H2 */}
-        <div className="relative px-[24px] py-[48px] sm:py-[64px] lg:py-[72px] min-h-[560px] md:min-h-[700px] lg:min-h-[790px] flex items-center justify-center overflow-hidden">
+        <div className="relative px-[20px] py-[40px] sm:py-[64px] lg:py-[72px] min-h-0 md:min-h-[700px] lg:min-h-[790px] flex items-center justify-center overflow-hidden">
           {/* Desktop / Tablet Circular Orbit Ring */}
           <div
             aria-hidden="true"

@@ -21,16 +21,16 @@ export function FaqSection() {
   return (
     <section
       id="faq"
-      className="w-full bg-white pt-[80px] pb-[120px] px-[24px] lg:px-[60px]"
+      className="w-full bg-white py-[56px] lg:pt-[80px] lg:pb-[120px] px-[20px] sm:px-[24px] lg:px-[60px]"
     >
-      <div className="mx-auto max-w-[1200px] grid grid-cols-1 lg:grid-cols-[0.82fr_1.18fr] gap-[48px] lg:gap-[64px] items-start">
-        {/* Left Column: Pale Mint Book an Appointment CTA Card */}
+      <div className="mx-auto max-w-[1200px] grid grid-cols-1 lg:grid-cols-[0.82fr_1.18fr] gap-[40px] lg:gap-[64px] items-start">
+        {/* Left Column: Pale Ice Book an Appointment CTA Card */}
         <motion.div
           initial={{ opacity: 0, y: 24 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, amount: 0.3 }}
           transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
-          className="relative w-full min-h-[380px] lg:min-h-[430px] rounded-[20px] bg-gradient-to-b from-[#EFFCFF] to-[#DFF9FF] p-[32px] sm:p-[38px] flex flex-col justify-between overflow-hidden"
+          className="relative w-full min-h-[320px] sm:min-h-[380px] lg:min-h-[430px] rounded-[20px] bg-gradient-to-b from-[#EFFCFF] to-[#DFF9FF] p-[26px] sm:p-[38px] flex flex-col justify-between overflow-hidden"
         >
           <div className="flex flex-col items-start gap-[20px] pb-[64px]">
             <img
@@ -74,7 +74,7 @@ export function FaqSection() {
             <span className="font-sans text-[14px] font-semibold uppercase tracking-[0.04em] text-[#0077B6]">
               {siteData.faq.eyebrow}
             </span>
-            <h2 className="font-serif text-[34px] sm:text-[42px] font-normal leading-[50.4px] tracking-[-0.84px] text-black">
+            <h2 className="font-serif text-[28px] sm:text-[42px] font-normal leading-[1.2] tracking-[-0.02em] text-black">
               {siteData.faq.heading}
             </h2>
           </motion.div>

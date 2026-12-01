@@ -40,8 +40,8 @@ export default function VisitUsPage() {
       <Navbar />
 
       {/* 1. Hero & Glassmorphic Booking Form Section */}
-      <section className="w-full p-[8px] bg-white">
-        <div className="relative w-full min-h-[640px] lg:min-h-[680px] rounded-[15px] overflow-hidden bg-[#03045E] flex items-end justify-center pt-[120px] lg:pt-[130px] pb-[44px] lg:pb-[52px] px-[20px] sm:px-[40px] lg:px-[52px]">
+      <section className="w-full bg-white">
+        <div className="relative w-full min-h-[640px] lg:min-h-[680px] overflow-hidden bg-[#03045E] flex items-end justify-center pt-[120px] lg:pt-[130px] pb-[44px] lg:pb-[52px] px-[20px] sm:px-[40px] lg:px-[52px]">
           {/* Full-bleed consultation photo */}
           <motion.img
             initial={{ scale: 1.04, opacity: 0.85 }}

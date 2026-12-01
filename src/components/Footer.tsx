@@ -7,7 +7,7 @@ import { siteData } from "@/data/siteData";
 
 export function Footer() {
   return (
-    <footer className="relative w-full bg-[#03045E] text-white pt-[100px] pb-[60px] px-[24px] lg:px-[60px] overflow-hidden">
+    <footer className="relative w-full bg-[#03045E] text-white pt-[64px] pb-[44px] lg:pt-[100px] lg:pb-[60px] px-[20px] sm:px-[24px] lg:px-[60px] overflow-hidden">
       {/* Subtle organic decorative dark teal blobs on upper-left */}
       <div
         aria-hidden="true"
@@ -18,14 +18,14 @@ export function Footer() {
         className="pointer-events-none absolute top-[140px] -left-[80px] w-[320px] h-[320px] rounded-full bg-[#0077B6]/15 blur-[50px]"
       />
 
-      <div className="relative z-10 mx-auto max-w-[1200px] flex flex-col gap-[80px]">
+      <div className="relative z-10 mx-auto max-w-[1200px] flex flex-col gap-[48px] lg:gap-[80px]">
         {/* Top Centered CTA Block */}
         <motion.div
           initial={{ opacity: 0, y: 24 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, amount: 0.3 }}
           transition={{ duration: 0.65, ease: [0.22, 1, 0.36, 1] }}
-          className="flex flex-col items-center text-center gap-[28px]"
+          className="flex flex-col items-center text-center gap-[22px] lg:gap-[28px]"
         >
           <div
             style={{
@@ -38,10 +38,10 @@ export function Footer() {
             <img
               src={siteData.brand.logoSquare}
               alt={`${siteData.brand.name} logo`}
-              style={{ height: "48px", width: "auto", display: "block" }}
+              style={{ height: "44px", width: "auto", display: "block" }}
             />
           </div>
-          <h2 className="font-serif text-[34px] sm:text-[42px] font-normal leading-[50.4px] tracking-[-0.84px] text-white max-w-[520px]">
+          <h2 className="font-serif text-[28px] sm:text-[42px] font-normal leading-[1.2] tracking-[-0.02em] text-white max-w-[520px]">
             {siteData.footer.ctaHeading}
           </h2>
           <Link

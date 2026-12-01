@@ -1,17 +1,13 @@
 "use client";
 
-import React, { useState } from "react";
-import Link from "next/link";
-import { motion, AnimatePresence } from "motion/react";
-import { Play, X } from "lucide-react";
+import React from "react";
+import { motion } from "motion/react";
 import { siteData } from "@/data/siteData";
 
 export function HeroSection() {
-  const [videoOpen, setVideoOpen] = useState(false);
-
   return (
-    <section className="w-full p-[8px] bg-white">
-      <div className="relative w-full h-[540px] sm:h-[600px] lg:h-[660px] rounded-[15px] overflow-hidden bg-[#03045E]">
+    <section className="w-full bg-white">
+      <div className="relative w-full min-h-[540px] sm:min-h-[600px] lg:h-[660px] overflow-hidden bg-[#03045E] flex flex-col justify-end">
         {/* Full-bleed background photograph */}
         <motion.img
           initial={{ scale: 1.04, opacity: 0.85 }}
@@ -25,145 +21,51 @@ export function HeroSection() {
         {/* Subtle bottom & edge gradient overlays for text legibility */}
         <div
           aria-hidden="true"
-          className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/25 to-black/15"
+          className="absolute inset-0 bg-gradient-to-t from-black/75 via-black/30 to-black/15"
         />
 
         {/* Bottom-pinned content */}
-        <div className="relative z-10 h-full w-full flex flex-col justify-end px-[24px] sm:px-[40px] lg:px-[60px] pb-[44px] sm:pb-[60px]">
-          <div className="mx-auto w-full max-w-[1200px] flex flex-col lg:flex-row lg:items-end justify-between gap-[36px]">
-            {/* Left Column: Rating + H1 + CTA */}
-            <div className="max-w-[590px] flex flex-col items-start gap-[22px]">
-              {/* 5-Star Review Badge */}
-              <motion.div
-                initial={{ opacity: 0, y: 16 }}
-                animate={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.6, delay: 0.15, ease: [0.22, 1, 0.36, 1] }}
-                className="flex items-center gap-[12px]"
-              >
-                <div className="flex items-center gap-[3px]" aria-label="5 out of 5 stars">
-                  {Array.from({ length: siteData.hero.starCount }).map((_, idx) => (
-                    <svg
-                      key={idx}
-                      width="16"
-                      height="16"
-                      viewBox="0 0 24 24"
-                      fill="#FFD942"
-                      xmlns="http://www.w3.org/2000/svg"
-                    >
-                      <path d="M12 2L14.9 8.6L22 9.3L16.6 14L18.2 21L12 17.3L5.8 21L7.4 14L2 9.3L9.1 8.6L12 2Z" />
-                    </svg>
-                  ))}
-                </div>
-                <span className="h-[16px] w-[1px] bg-white/35" aria-hidden="true" />
-                <span className="font-sans text-[15px] sm:text-[16px] font-medium leading-[19.2px] text-white">
-                  {siteData.hero.ratingText}
-                </span>
-              </motion.div>
-
-              {/* H1 Headline */}
-              <motion.h1
-                initial={{ opacity: 0, y: 22 }}
-                animate={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.7, delay: 0.25, ease: [0.22, 1, 0.36, 1] }}
-                className="font-serif text-[36px] sm:text-[44px] lg:text-[50px] font-normal leading-[1.2] text-white tracking-[-0.01em]"
-              >
-                {siteData.hero.heading}
-              </motion.h1>
-
-              {/* Primary CTA Button */}
-              <motion.div
-                initial={{ opacity: 0, y: 18 }}
-                animate={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.65, delay: 0.38, ease: [0.22, 1, 0.36, 1] }}
-              >
-                <Link
-                  href={siteData.hero.cta.href}
-                  className="inline-flex items-center justify-center bg-white text-black font-sans text-[17px] sm:text-[18px] font-medium px-[24px] py-[14px] rounded-[12px] transition-all duration-200 hover:bg-white/90 hover:scale-[1.02] active:scale-[0.98]"
-                >
-                  {siteData.hero.cta.label}
-                </Link>
-              </motion.div>
-            </div>
-
-            {/* Right Column: Video Preview Card + Subcopy */}
+        <div className="relative z-10 w-full pt-[96px] sm:pt-[110px] lg:pt-[120px] px-[20px] sm:px-[40px] lg:px-[60px] pb-[36px] sm:pb-[48px] lg:pb-[60px]">
+          <div className="mx-auto w-full max-w-[1200px] flex flex-col items-start gap-[18px] sm:gap-[22px]">
+            {/* 5-Star Review Badge */}
             <motion.div
-              initial={{ opacity: 0, y: 20 }}
+              initial={{ opacity: 0, y: 16 }}
               animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.7, delay: 0.42, ease: [0.22, 1, 0.36, 1] }}
-              className="flex flex-col items-start lg:items-end gap-[14px] max-w-[300px]"
+              transition={{ duration: 0.6, delay: 0.15, ease: [0.22, 1, 0.36, 1] }}
+              className="flex flex-wrap items-center gap-[8px] sm:gap-[12px]"
             >
-              <button
-                type="button"
-                onClick={() => setVideoOpen(true)}
-                aria-label={`Play ${siteData.hero.videoPreview.videoTitle} video`}
-                className="group relative w-[267px] h-[150px] rounded-[12px] overflow-hidden border border-white/15 shadow-[0_12px_32px_rgba(0,0,0,0.3)] cursor-pointer text-left bg-black"
-              >
-                <video
-                  src={siteData.hero.videoPreview.videoSrc}
-                  poster={siteData.hero.videoPreview.thumbnail}
-                  autoPlay
-                  muted
-                  loop
-                  playsInline
-                  className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
-                />
-                <div className="absolute inset-0 bg-black/20 flex items-center justify-center transition-colors duration-300 group-hover:bg-black/10">
-                  <div className="w-[44px] h-[44px] rounded-full bg-black/50 backdrop-blur-[4px] border border-white/25 flex items-center justify-center transition-transform duration-300 group-hover:scale-110">
-                    <Play size={16} className="text-white fill-white ml-[2px]" />
-                  </div>
-                </div>
-              </button>
-
-              <p className="font-sans text-[14px] font-normal leading-[19.6px] text-white/80 lg:text-right">
-                {siteData.hero.videoPreview.caption}
-              </p>
+              <div className="flex items-center gap-[3px]" aria-label="5 out of 5 stars">
+                {Array.from({ length: siteData.hero.starCount }).map((_, idx) => (
+                  <svg
+                    key={idx}
+                    width="15"
+                    height="15"
+                    viewBox="0 0 24 24"
+                    fill="#FFD942"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <path d="M12 2L14.9 8.6L22 9.3L16.6 14L18.2 21L12 17.3L5.8 21L7.4 14L2 9.3L9.1 8.6L12 2Z" />
+                  </svg>
+                ))}
+              </div>
+              <span className="hidden sm:inline-block h-[16px] w-[1px] bg-white/35" aria-hidden="true" />
+              <span className="font-sans text-[13px] sm:text-[16px] font-medium leading-[1.3] text-white">
+                {siteData.hero.ratingText}
+              </span>
             </motion.div>
+
+            {/* H1 Headline */}
+            <motion.h1
+              initial={{ opacity: 0, y: 22 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.7, delay: 0.25, ease: [0.22, 1, 0.36, 1] }}
+              className="max-w-[640px] font-serif text-[32px] sm:text-[44px] lg:text-[52px] font-normal leading-[1.18] text-white tracking-[-0.01em]"
+            >
+              {siteData.hero.heading}
+            </motion.h1>
           </div>
         </div>
       </div>
-
-      {/* Video Player Modal for MIGS Educational Video */}
-      <AnimatePresence>
-        {videoOpen && (
-          <motion.div
-            initial={{ opacity: 0 }}
-            animate={{ opacity: 1 }}
-            exit={{ opacity: 0 }}
-            className="fixed inset-0 z-[100] bg-black/80 backdrop-blur-sm flex items-center justify-center p-[20px]"
-            onClick={() => setVideoOpen(false)}
-          >
-            <motion.div
-              initial={{ scale: 0.95, opacity: 0 }}
-              animate={{ scale: 1, opacity: 1 }}
-              exit={{ scale: 0.95, opacity: 0 }}
-              transition={{ duration: 0.2 }}
-              className="relative w-full max-w-[820px] rounded-[16px] bg-[#03045E] overflow-hidden shadow-2xl border border-white/15"
-              onClick={(e) => e.stopPropagation()}
-            >
-              <div className="flex items-center justify-between px-[20px] py-[14px] border-b border-white/10">
-                <span className="font-serif text-[18px] text-white">
-                  {siteData.hero.videoPreview.videoTitle}
-                </span>
-                <button
-                  type="button"
-                  onClick={() => setVideoOpen(false)}
-                  aria-label="Close video"
-                  className="w-[32px] h-[32px] rounded-full bg-white/10 text-white flex items-center justify-center hover:bg-white/20 cursor-pointer"
-                >
-                  <X size={16} />
-                </button>
-              </div>
-              <video
-                src={siteData.hero.videoPreview.videoSrc}
-                controls
-                autoPlay
-                playsInline
-                className="w-full max-h-[75vh] bg-black"
-              />
-            </motion.div>
-          </motion.div>
-        )}
-      </AnimatePresence>
     </section>
   );
 }

@@ -22,9 +22,9 @@ export function WhyClinicHubSection() {
   );
 
   return (
-    <section id="why-us" className="w-full bg-white py-[15px] px-[8px]">
+    <section id="why-us" className="w-full bg-white">
       <div
-        className="relative w-full rounded-[25px] overflow-hidden pt-[60px] pb-[80px] lg:pb-[100px] px-[20px] sm:px-[40px] lg:px-[60px]"
+        className="relative w-full overflow-hidden pt-[48px] pb-[56px] sm:pt-[60px] lg:pb-[100px] px-[16px] sm:px-[40px] lg:px-[60px]"
         style={{
           background:
             "linear-gradient(180deg, #0077B6 28%, #03045E 90%)",
@@ -64,7 +64,7 @@ export function WhyClinicHubSection() {
             <span className="font-sans text-[14px] font-semibold uppercase tracking-[0.04em] text-white drop-shadow-[0_1px_6px_rgba(0,0,0,0.18)]">
               {siteData.whyClinicHub.eyebrow}
             </span>
-            <h2 className="font-serif text-[34px] sm:text-[42px] font-normal leading-[50.4px] tracking-[-0.84px] text-white drop-shadow-[0_2px_12px_rgba(0,0,0,0.2)]">
+            <h2 className="font-serif text-[28px] sm:text-[42px] font-normal leading-[1.2] tracking-[-0.02em] text-white drop-shadow-[0_2px_12px_rgba(0,0,0,0.2)]">
               {siteData.whyClinicHub.heading}
             </h2>
           </motion.div>
@@ -185,7 +185,7 @@ export function WhyClinicHubSection() {
                 delay: 0.14,
                 ease: [0.22, 1, 0.36, 1],
               }}
-              className="rounded-[15px] bg-[#000137]/40 backdrop-blur-[8px] border border-white/10 p-[26px] min-h-[560px] lg:min-h-[600px] flex flex-col justify-between gap-[24px]"
+              className="rounded-[15px] bg-[#000137]/40 backdrop-blur-[8px] border border-white/10 p-[20px] sm:p-[26px] min-h-0 lg:min-h-[600px] flex flex-col justify-between gap-[24px]"
             >
               {/* Frosted Schedule Appointment + Overlapping Mini Calendar Mockup */}
               <div className="relative w-full flex flex-col items-center justify-center pt-[14px] pb-[20px]">
@@ -245,7 +245,7 @@ export function WhyClinicHubSection() {
                 <motion.div
                   whileHover={{ y: -3 }}
                   transition={{ type: "spring", stiffness: 280, damping: 22 }}
-                  className="-mt-[16px] ml-auto sm:mr-[16px] w-[228px] rounded-[12px] bg-white p-[12px] shadow-[0_14px_32px_rgba(0,0,0,0.22)] border border-black/5"
+                  className="-mt-[16px] mx-auto sm:ml-auto sm:mr-[16px] w-[228px] rounded-[12px] bg-white p-[12px] shadow-[0_14px_32px_rgba(0,0,0,0.22)] border border-black/5"
                 >
                   <div className="flex items-center justify-between mb-[10px]">
                     <ChevronLeft size={14} className="text-black/50" />

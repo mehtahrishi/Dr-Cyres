@@ -24,21 +24,21 @@ export function TestimonialsSection() {
   return (
     <section
       id="reviews"
-      className="w-full bg-white py-[80px] overflow-hidden"
+      className="w-full bg-white py-[56px] lg:py-[80px] overflow-hidden"
     >
       {/* Header Row */}
-      <div className="mx-auto max-w-[1200px] px-[24px] lg:px-[60px] mb-[44px] flex items-end justify-between gap-[20px]">
+      <div className="mx-auto max-w-[1200px] px-[20px] sm:px-[24px] lg:px-[60px] mb-[32px] lg:mb-[44px] flex items-end justify-between gap-[16px]">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, amount: 0.4 }}
           transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
-          className="flex flex-col gap-[12px]"
+          className="flex flex-col gap-[10px]"
         >
-          <span className="font-sans text-[14px] font-semibold uppercase tracking-[0.04em] text-[#0077B6]">
+          <span className="font-sans text-[13px] sm:text-[14px] font-semibold uppercase tracking-[0.04em] text-[#0077B6]">
             {siteData.testimonials.eyebrow}
           </span>
-          <h2 className="font-serif text-[34px] sm:text-[42px] font-normal leading-[50.4px] tracking-[-0.84px] text-black">
+          <h2 className="font-serif text-[28px] sm:text-[42px] font-normal leading-[1.2] tracking-[-0.02em] text-black">
             {siteData.testimonials.heading}
           </h2>
         </motion.div>
@@ -75,7 +75,7 @@ export function TestimonialsSection() {
       </div>
 
       {/* Horizontal Peeking Carousel Track */}
-      <div className="mx-auto max-w-[1200px] px-[24px] lg:px-[60px]">
+      <div className="mx-auto max-w-[1200px] px-[20px] sm:px-[24px] lg:px-[60px]">
         <motion.div
           animate={{ x: `calc(-${activeIndex} * (min(100%, 1080px) + 20px))` }}
           transition={{ duration: 0.55, ease: [0.22, 1, 0.36, 1] }}
@@ -88,7 +88,7 @@ export function TestimonialsSection() {
             >
               {/* Left Lifestyle / Clinical Visual */}
               <div
-                className={`w-full h-[280px] sm:h-[380px] lg:h-[471px] rounded-[15px] overflow-hidden ${
+                className={`w-full h-[220px] sm:h-[380px] lg:h-[471px] rounded-[15px] overflow-hidden ${
                   item.bgClass || "bg-[#F2F5F5]"
                 }`}
               >
@@ -96,26 +96,26 @@ export function TestimonialsSection() {
                   src={item.image}
                   alt={item.alt}
                   className={`w-full h-full ${
-                    item.fit === "contain" ? "object-contain p-[24px]" : "object-cover"
+                    item.fit === "contain" ? "object-contain p-[16px] sm:p-[24px]" : "object-cover"
                   }`}
                 />
               </div>
 
-              {/* Right Pale Mint Details Card */}
-              <div className="relative w-full min-h-[340px] lg:h-[471px] rounded-[14px] bg-[#DFF9FF] p-[28px] sm:p-[32px] flex flex-col justify-between overflow-hidden">
-                <div className="flex flex-col gap-[24px] pb-[64px]">
+              {/* Right Pale Ice Details Card */}
+              <div className="relative w-full min-h-[300px] lg:h-[471px] rounded-[14px] bg-[#DFF9FF] p-[22px] sm:p-[32px] flex flex-col justify-between overflow-hidden">
+                <div className="flex flex-col gap-[18px] sm:gap-[24px] pb-[68px]">
                   {/* Stat + Sublabel */}
                   <div className="flex flex-col gap-[4px]">
-                    <span className="font-serif text-[38px] sm:text-[42px] font-normal leading-[1.15] text-black tracking-[-0.02em]">
+                    <span className="font-serif text-[34px] sm:text-[42px] font-normal leading-[1.15] text-black tracking-[-0.02em]">
                       {item.stat}
                     </span>
-                    <span className="font-sans text-[14px] font-normal text-black/60">
+                    <span className="font-sans text-[13px] sm:text-[14px] font-normal text-black/60">
                       {item.statLabel}
                     </span>
                   </div>
 
                   {/* Quote */}
-                  <p className="font-sans text-[17px] sm:text-[18px] font-normal leading-[25.2px] text-black">
+                  <p className="font-sans text-[15px] sm:text-[18px] font-normal leading-[1.5] text-black">
                     {item.quote}
                   </p>
                 </div>

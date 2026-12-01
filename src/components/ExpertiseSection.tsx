@@ -46,10 +46,10 @@ function SpecialtyCard({
         />
       </div>
       <InvertedNotch
-        cornerSize={22}
-        className="px-[16px] py-[10px]"
+        cornerSize={20}
+        className="px-[12px] sm:px-[16px] py-[8px] sm:py-[10px]"
       >
-        <span className="font-sans text-[16px] font-medium leading-[1.2] text-black whitespace-nowrap">
+        <span className="font-sans text-[13px] sm:text-[16px] font-medium leading-[1.2] text-black whitespace-nowrap">
           {item.title}
         </span>
       </InvertedNotch>
@@ -74,21 +74,21 @@ export function ExpertiseSection() {
   return (
     <section
       id="expertise"
-      className="w-full bg-white pt-[120px] pb-[80px] px-[16px] sm:px-[24px] lg:px-[60px]"
+      className="w-full bg-white pt-[64px] pb-[56px] sm:pt-[96px] lg:pt-[120px] lg:pb-[80px] px-[16px] sm:px-[24px] lg:px-[60px] overflow-x-clip"
     >
-      <div className="mx-auto max-w-[1200px] flex flex-col items-center gap-[40px]">
+      <div className="mx-auto max-w-[1200px] flex flex-col items-center gap-[32px] lg:gap-[40px]">
         {/* Section Header */}
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, amount: 0.4 }}
           transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
-          className="flex flex-col items-center text-center gap-[12px]"
+          className="flex flex-col items-center text-center gap-[10px]"
         >
-          <span className="font-sans text-[14px] font-semibold uppercase tracking-[0.04em] text-[#0077B6]">
+          <span className="font-sans text-[13px] sm:text-[14px] font-semibold uppercase tracking-[0.04em] text-[#0077B6]">
             {siteData.expertise.eyebrow}
           </span>
-          <h2 className="font-serif text-[34px] sm:text-[42px] font-normal leading-[50.4px] tracking-[-0.84px] text-black">
+          <h2 className="font-serif text-[28px] sm:text-[42px] font-normal leading-[1.2] tracking-[-0.02em] text-black">
             {siteData.expertise.heading}
           </h2>
         </motion.div>

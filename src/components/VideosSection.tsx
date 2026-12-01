@@ -17,24 +17,24 @@ export function VideosSection() {
   return (
     <section
       id="videos"
-      className="w-full bg-white py-[80px] px-[24px] lg:px-[60px]"
+      className="w-full bg-white py-[56px] lg:py-[80px] px-[20px] sm:px-[24px] lg:px-[60px]"
     >
-      <div className="mx-auto max-w-[1200px] flex flex-col items-center gap-[40px]">
+      <div className="mx-auto max-w-[1200px] flex flex-col items-center gap-[32px] lg:gap-[40px]">
         {/* Header */}
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, amount: 0.4 }}
           transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
-          className="flex flex-col items-center text-center gap-[12px] max-w-[640px]"
+          className="flex flex-col items-center text-center gap-[10px] max-w-[640px]"
         >
-          <span className="font-sans text-[14px] font-semibold uppercase tracking-[0.04em] text-[#0077B6]">
+          <span className="font-sans text-[13px] sm:text-[14px] font-semibold uppercase tracking-[0.04em] text-[#0077B6]">
             {siteData.videos.eyebrow}
           </span>
-          <h2 className="font-serif text-[34px] sm:text-[42px] font-normal leading-[50.4px] tracking-[-0.84px] text-black">
+          <h2 className="font-serif text-[28px] sm:text-[42px] font-normal leading-[1.2] tracking-[-0.02em] text-black">
             {siteData.videos.heading}
           </h2>
-          <p className="font-sans text-[16px] sm:text-[17px] font-normal leading-[1.5] text-black/70">
+          <p className="font-sans text-[15px] sm:text-[17px] font-normal leading-[1.5] text-black/70">
             {siteData.videos.subtitle}
           </p>
         </motion.div>
