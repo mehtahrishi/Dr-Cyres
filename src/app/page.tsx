@@ -3,10 +3,9 @@ import { Navbar } from "@/components/Navbar";
 import { HeroSection } from "@/components/HeroSection";
 import { MetricsSection } from "@/components/MetricsSection";
 import { AboutSection } from "@/components/AboutSection";
-import { ExpertiseSection } from "@/components/ExpertiseSection";
+import { GlaucomaServicesSection } from "@/components/GlaucomaServicesSection";
 import { HowItWorksSection } from "@/components/HowItWorksSection";
 import { WhyClinicHubSection } from "@/components/WhyClinicHubSection";
-import { DoctorsSection } from "@/components/DoctorsSection";
 import { TestimonialsSection } from "@/components/TestimonialsSection";
 import { VideosSection } from "@/components/VideosSection";
 import { FaqSection } from "@/components/FaqSection";
@@ -20,10 +19,9 @@ export default function HomePage() {
       <HeroSection />
       <MetricsSection />
       <AboutSection />
-      <ExpertiseSection />
+      <GlaucomaServicesSection />
       <HowItWorksSection />
       <WhyClinicHubSection />
-      <DoctorsSection />
       <TestimonialsSection />
       <VideosSection />
       <FaqSection />

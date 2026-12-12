@@ -3,6 +3,12 @@ export interface NavLink {
   href: string;
 }
 
+export interface NavServiceItem {
+  label: string;
+  description: string;
+  href: string;
+}
+
 export interface MetricItem {
   value: string;
   label: string;
@@ -89,9 +95,26 @@ export const siteData = {
   },
 
   nav: {
+    services: [
+      {
+        label: "MIGS Surgery",
+        description: "Hydrus® & iStent inject® W microstent implantation",
+        href: "/services/migs-surgery",
+      },
+      {
+        label: "Kahook Dual Blade Glaucoma Surgery",
+        description: "Precision excisional goniotomy for natural drainage",
+        href: "/services/kahook-dual-blade",
+      },
+      {
+        label: "Bent Ab Interno Needle Goniectomy",
+        description: "Implant-free BANG trabecular excision procedure",
+        href: "/services/bent-ab-interno-needle-goniectomy",
+      },
+    ] as NavServiceItem[],
     links: [
-      { label: "Implants", href: "/#expertise" },
-      { label: "Why MIGS", href: "/#why-us" },
+      { label: "Home", href: "/" },
+      { label: "Why Us", href: "/#why-us" },
       { label: "Videos", href: "/#videos" },
       { label: "Evidence", href: "/#reviews" },
     ] as NavLink[],
@@ -102,9 +125,9 @@ export const siteData = {
   },
 
   hero: {
-    ratingText: "Hydrus® · iStent inject® W · Glaucoma Care in Mumbai",
+    ratingText: "MIGS · Kahook Dual Blade · Bent Ab Interno Needle Goniectomy",
     starCount: 5,
-    heading: "Minimally Invasive Glaucoma Surgery (MIGS)",
+    heading: "Advanced Glaucoma Surgery in Mumbai",
     cta: {
       label: "Book a Glaucoma Consultation",
       href: "/visit-us",
@@ -509,19 +532,26 @@ export const siteData = {
     ctaButtonHref: "/visit-us",
     columns: [
       {
-        heading: "MIGS Sections",
+        heading: "Explore",
         links: [
-          { label: "Implants & Scale", href: "/#expertise" },
-          { label: "How MIGS Works", href: "/#how-it-works" },
-          { label: "Closer Look Gallery", href: "/#doctors" },
+          { label: "Home", href: "/" },
+          { label: "Our Glaucoma Surgeries", href: "/#services" },
+          { label: "How Surgery Works", href: "/#how-it-works" },
           { label: "Clinical Evidence", href: "/#reviews" },
         ],
       },
       {
-        heading: "Glaucoma Care",
+        heading: "Glaucoma Services",
         links: [
-          { label: "MIGS Glaucoma Surgery", href: "/" },
-          { label: "Glaucoma Videos", href: "/#videos" },
+          { label: "MIGS Surgery", href: "/services/migs-surgery" },
+          {
+            label: "Kahook Dual Blade Surgery",
+            href: "/services/kahook-dual-blade",
+          },
+          {
+            label: "Bent Ab Interno Needle Goniectomy",
+            href: "/services/bent-ab-interno-needle-goniectomy",
+          },
           { label: "Book Consultation", href: "/visit-us" },
           { label: "Privacy Policy", href: "/privacy-policy" },
         ],
@@ -592,6 +622,8 @@ export const siteData = {
         services: [
           "MIGS — Hydrus® Microstent Assessment",
           "MIGS — iStent inject® W Assessment",
+          "Kahook Dual Blade Glaucoma Surgery (KDB)",
+          "Bent Ab Interno Needle Goniectomy (BANG)",
           "Comprehensive Glaucoma Evaluation (IOP, OCT & Gonioscopy)",
           "SLT Nano Laser for Glaucoma",
           "Non-Penetrating Glaucoma Surgery / Canaloplasty",
