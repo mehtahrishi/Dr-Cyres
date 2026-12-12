@@ -83,6 +83,7 @@ export function AboutSection() {
                       <img
                         src={img.src}
                         alt={img.alt}
+                        style={{ objectPosition: img.objectPosition || "center" }}
                         className="w-full h-full object-cover rounded-[15px] shadow-[0_14px_30px_rgba(0,0,0,0.35)]"
                       />
                     </div>
@@ -111,6 +112,7 @@ export function AboutSection() {
                   key={img.src}
                   src={img.src}
                   alt={img.alt}
+                  style={{ objectPosition: img.objectPosition || "center" }}
                   className="w-full aspect-square object-cover rounded-[12px]"
                 />
               ))}

@@ -11,6 +11,7 @@ export interface MetricItem {
 export interface OrbitImage {
   src: string;
   alt: string;
+  objectPosition?: string;
 }
 
 export interface SpecialtyItem {
@@ -144,26 +145,32 @@ export const siteData = {
       {
         src: "https://cyreseye.com/wp-content/uploads/2026/02/dr-scaled-1.jpeg",
         alt: "Dr. Cyres K. Mehta — Surgical Chief, International Eye Centre",
+        objectPosition: "center 18%",
       },
       {
-        src: "https://cyreseye.com/wp-content/uploads/2026/01/img01-1024x655.jpg",
-        alt: "Dr. Cyres K. Mehta receiving international ophthalmology award",
+        src: "https://cyreseye.com/wp-content/uploads/2026/01/doctor.webp",
+        alt: "Dr. Cyres K. Mehta at the ophthalmic slit-lamp microscope",
+        objectPosition: "80% 20%",
       },
       {
-        src: "https://cyreseye.com/wp-content/uploads/2026/01/img04-1024x655.jpg",
-        alt: "Dr. Cyres K. Mehta honoured at ophthalmology felicitation ceremony",
+        src: "https://cyreseye.com/wp-content/uploads/2026/01/dr-cyres-mehta-international-eye-centre-apollo-bunder-mumbai-ophthalmologists-u5mpp88jg8.jpg",
+        alt: "Dr. Cyres K. Mehta performing micro-incision eye surgery",
+        objectPosition: "55% 20%",
       },
       {
-        src: "https://cyreseye.com/wp-content/uploads/2026/01/img08-1024x655.jpg",
-        alt: "Dr. Cyres K. Mehta international conference recognition",
+        src: "https://cyreseye.com/wp-content/uploads/2026/02/doctor-1.webp",
+        alt: "Dr. Cyres K. Mehta in clinic consultation suite",
+        objectPosition: "center 12%",
       },
       {
-        src: "https://cyreseye.com/wp-content/uploads/2026/01/img12-1024x655.jpg",
-        alt: "Dr. Cyres K. Mehta award presentation",
+        src: "https://cyreseye.com/wp-content/uploads/2026/01/banner-home04.jpg",
+        alt: "Dr. Cyres K. Mehta at International Eye Centre, Mumbai",
+        objectPosition: "75% 18%",
       },
       {
-        src: "https://cyreseye.com/wp-content/uploads/2026/01/img18-1024x655.jpg",
-        alt: "Dr. Cyres K. Mehta clinical excellence honour",
+        src: "https://cyreseye.com/wp-content/uploads/2026/01/Global-Training-Pedigree.webp",
+        alt: "Dr. Cyres K. Mehta consulting with a glaucoma patient",
+        objectPosition: "18% 25%",
       },
     ] as OrbitImage[],
   },
@@ -214,8 +221,8 @@ export const siteData = {
       },
       {
         title: "Diagnostic Precision",
-        image: "https://cyreseye.com/wp-content/uploads/2026/08/machine.jpg",
-        alt: "Advanced ophthalmic diagnostic and surgical system",
+        image: "https://cyreseye.com/wp-content/uploads/2026/01/thumbs05.jpg",
+        alt: "ZEISS VISUCAM 500 ophthalmic fundus and optic-nerve diagnostic imaging system",
         column: "right",
         size: "square",
         fit: "cover",
