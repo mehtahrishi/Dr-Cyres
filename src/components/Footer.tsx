@@ -38,7 +38,7 @@ export function Footer() {
             <img
               src={siteData.brand.logoSquare}
               alt={`${siteData.brand.name} logo`}
-              style={{ height: "44px", width: "auto", display: "block" }}
+              className="h-[56px] sm:h-[68px] w-auto block"
             />
           </div>
           <h2 className="font-serif text-[28px] sm:text-[42px] font-normal leading-[1.2] tracking-[-0.02em] text-white max-w-[520px]">

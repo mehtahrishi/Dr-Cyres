@@ -13,7 +13,7 @@ export function Navbar() {
     <header className="fixed top-[20px] md:top-[25px] left-0 right-0 z-50 px-[16px] md:px-[40px] lg:px-[60px] pointer-events-none">
       <nav
         aria-label="Primary navigation"
-        className="mx-auto max-w-[1200px] h-[55px] flex items-center justify-between"
+        className="mx-auto max-w-[1200px] min-h-[55px] flex items-center justify-between"
       >
         {/* Left Logo Pill */}
         <motion.div
@@ -25,20 +25,13 @@ export function Navbar() {
           <Link
             href="/"
             aria-label={siteData.brand.name}
-            className="flex items-center justify-center h-[50px] bg-black/60 backdrop-blur-[5px] rounded-[10px] p-[5px] transition-colors duration-200 hover:bg-black/75"
+            className="flex items-center justify-center bg-black/60 backdrop-blur-[5px] rounded-[12px] p-[5px] md:p-[6px] transition-colors duration-200 hover:bg-black/75"
           >
-            <div
-              style={{
-                backgroundColor: "#FFFFFF",
-                borderRadius: "7px",
-                padding: "5px 12px",
-              }}
-              className="h-full flex items-center justify-center shadow-[0_3px_6px_rgba(0,0,0,0.25)]"
-            >
+            <div className="flex items-center justify-center bg-white rounded-[8px] px-[14px] py-[6px] md:px-[18px] md:py-[8px] shadow-[0_3px_6px_rgba(0,0,0,0.25)]">
               <img
                 src={siteData.brand.logoSquare}
                 alt={`${siteData.brand.name} logo`}
-                style={{ height: "28px", width: "auto", display: "block" }}
+                className="h-[44px] sm:h-[52px] md:h-[60px] w-auto block"
               />
             </div>
           </Link>

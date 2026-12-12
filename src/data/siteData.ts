@@ -128,7 +128,7 @@ export const siteData = {
     },
     {
       value: "59%",
-      label: "Hydrus® patients\nmedication-free at 5 years",
+      label: "Stent implantation\nmedication-free for 5 years",
     },
     {
       value: "55%",
@@ -138,7 +138,7 @@ export const siteData = {
 
   about: {
     editorialStatement:
-      "Glaucoma can damage the optic nerve silently as pressure builds inside the eye. Before MIGS, the choices were often daily glaucoma drops for life or a major filtering operation. MIGS works from inside the eye using its natural drainage pathway — leaving the outer wall untouched.",
+      "Glaucoma silently raises eye pressure. MIGS restores natural drainage from inside the eye — avoiding lifelong drops or major surgery.",
     heading: "Dr. Cyres K. Mehta — Pioneer in Non-Penetrating Glaucoma & MIGS",
     orbitImages: [
       {
@@ -369,13 +369,13 @@ export const siteData = {
       },
       {
         stat: "59%",
-        statLabel: "Medication-Free at Five Years",
+        statLabel: "Medication-Free for Five Years",
         quote:
-          "“59% of Hydrus® Microstent patients remained medication-free at five years in long-term HORIZON data, with serious adverse-event rates comparable to cataract surgery alone.”",
-        author: "Hydrus® Microstent",
-        department: "5-Year HORIZON Data",
+          "“59% of stent implantation patients remained medication-free for five years in long-term clinical data, with serious adverse-event rates comparable to cataract surgery alone.”",
+        author: "Stent Implantation",
+        department: "5-Year Clinical Data",
         image: "/images/migs/img4.jpeg",
-        alt: "Hydrus Microstent curved nitinol canal scaffold",
+        alt: "Micro-stent glaucoma drainage implant",
         fit: "contain",
         bgClass: "bg-[#F5FBFE]",
       },
