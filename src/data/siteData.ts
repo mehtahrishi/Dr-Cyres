@@ -109,9 +109,9 @@ export const siteData = {
       label: "Book a Glaucoma Consultation",
       href: "/visit-us",
     },
-    backgroundImage: "/images/migs/banner-hero-indian.jpg",
+    backgroundImage: "/images/migs/hero-migs-banner.jpg",
     backgroundAlt:
-      "Modern Mumbai eye care clinic lounge and patient consultation",
+      "Modern ophthalmic microsurgery suite with precision surgical microscope for MIGS glaucoma care",
     videoPreview: {
       thumbnail: "/images/migs/img1.jpeg",
       videoSrc: "/images/migs/video1.mp4",
@@ -576,9 +576,9 @@ export const siteData = {
       heading: "Book Your Glaucoma & MIGS Consultation",
       subtitle:
         "Call us on +91 98198 50971 or fill out the form to schedule your IOP, OCT, and gonioscopy suitability assessment in Colaba, Mumbai.",
-      backgroundImage: "/images/migs/glaucoma-hero-editorial.jpg",
+      backgroundImage: "/images/migs/book-visit-consultation.jpg",
       backgroundAlt:
-        "Indian ophthalmologist consulting with patient in sunlit clinic room",
+        "Dr. Cyres K. Mehta consulting with a patient at International Eye Centre, Mumbai",
       form: {
         fullNameLabel: "Full name *",
         fullNamePlaceholder: "Jane Smith",
