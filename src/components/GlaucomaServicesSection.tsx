@@ -5,7 +5,18 @@ import Link from "next/link";
 import { motion } from "motion/react";
 import { ArrowRight } from "lucide-react";
 
-const GLAUCOMA_SERVICES = [
+type GlaucomaService = {
+  badge: string;
+  title: string;
+  description: string;
+  image: string;
+  imageAlt: string;
+  imageFit: "cover" | "contain";
+  bgClass: string;
+  href: string;
+};
+
+const GLAUCOMA_SERVICES: GlaucomaService[] = [
   {
     badge: "Microstent Implants",
     title: "MIGS Surgery",
@@ -13,7 +24,7 @@ const GLAUCOMA_SERVICES = [
       "Hydrus® Microstent and iStent inject® W micro-implants placed through a 1.5 mm incision to restore natural aqueous outflow and reduce drop burden.",
     image: "/images/migs/service-migs.jpg",
     imageAlt: "Precision titanium and nitinol MIGS glaucoma microstents",
-    imageFit: "cover" as const,
+    imageFit: "cover",
     bgClass: "bg-[#F2FAFC]",
     href: "/services/migs-surgery",
   },
@@ -24,7 +35,7 @@ const GLAUCOMA_SERVICES = [
       "Precision ab interno dual-blade excision of blocked trabecular meshwork to open direct flow into Schlemm's canal — with zero permanent hardware left behind.",
     image: "/images/migs/service-kdb.jpg",
     imageAlt: "Kahook Dual Blade ophthalmic dual-blade goniotomy micro-instrument",
-    imageFit: "cover" as const,
+    imageFit: "cover",
     bgClass: "bg-[#F2FAFC]",
     href: "/services/kahook-dual-blade",
   },
@@ -36,7 +47,7 @@ const GLAUCOMA_SERVICES = [
     image: "/images/migs/service-bang.jpg",
     imageAlt:
       "Bent Ab Interno Needle Goniectomy (BANG) angled ophthalmic micro-needle",
-    imageFit: "cover" as const,
+    imageFit: "cover",
     bgClass: "bg-[#F2FAFC]",
     href: "/services/bent-ab-interno-needle-goniectomy",
   },
