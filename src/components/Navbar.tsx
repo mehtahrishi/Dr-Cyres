@@ -26,10 +26,10 @@ export function Navbar() {
   }, []);
 
   return (
-    <header className="fixed top-[20px] md:top-[25px] left-0 right-0 z-50 px-[16px] md:px-[40px] lg:px-[60px] pointer-events-none">
+    <header className="fixed top-[14px] md:top-[25px] left-0 right-0 z-50 px-[14px] md:px-[40px] lg:px-[60px] pointer-events-none">
       <nav
         aria-label="Primary navigation"
-        className="mx-auto max-w-[1200px] min-h-[55px] flex items-center justify-between"
+        className="mx-auto max-w-[1200px] min-h-[48px] md:min-h-[55px] flex items-center justify-between"
       >
         {/* Left Logo Pill */}
         <motion.div
@@ -41,13 +41,13 @@ export function Navbar() {
           <Link
             href="/"
             aria-label={siteData.brand.name}
-            className="flex items-center justify-center bg-black/60 backdrop-blur-[5px] rounded-[12px] p-[5px] md:p-[6px] transition-colors duration-200 hover:bg-black/75"
+            className="flex items-center justify-center bg-black/60 backdrop-blur-[5px] rounded-[10px] md:rounded-[12px] p-[4px] md:p-[6px] transition-colors duration-200 hover:bg-black/75"
           >
-            <div className="flex items-center justify-center bg-white rounded-[8px] px-[14px] py-[6px] md:px-[18px] md:py-[8px] shadow-[0_3px_6px_rgba(0,0,0,0.25)]">
+            <div className="flex items-center justify-center bg-white rounded-[7px] md:rounded-[8px] px-[10px] py-[5px] md:px-[18px] md:py-[8px] shadow-[0_3px_6px_rgba(0,0,0,0.25)]">
               <img
                 src={siteData.brand.logoSquare}
                 alt={`${siteData.brand.name} logo`}
-                className="h-[44px] sm:h-[52px] md:h-[60px] w-auto block"
+                className="h-[36px] sm:h-[46px] md:h-[60px] w-auto block"
               />
             </div>
           </Link>
@@ -159,7 +159,7 @@ export function Navbar() {
             animate={{ opacity: 1, y: 0, scale: 1 }}
             exit={{ opacity: 0, y: -10, scale: 0.98 }}
             transition={{ duration: 0.2 }}
-            className="md:hidden pointer-events-auto mt-[10px] mx-auto max-w-[1200px] bg-black/90 backdrop-blur-md rounded-[14px] p-[18px] flex flex-col gap-[12px] border border-white/10"
+            className="md:hidden pointer-events-auto mt-[10px] mx-auto max-w-[1200px] max-h-[calc(100vh-88px)] overflow-y-auto bg-black/90 backdrop-blur-md rounded-[14px] p-[16px] flex flex-col gap-[10px] border border-white/10"
           >
             {/* Mobile Services Expandable Group */}
             <div className="border-b border-white/10 pb-[10px]">

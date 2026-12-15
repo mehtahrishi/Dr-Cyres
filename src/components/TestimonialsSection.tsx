@@ -24,21 +24,21 @@ export function TestimonialsSection() {
   return (
     <section
       id="reviews"
-      className="w-full bg-white py-[56px] lg:py-[80px] overflow-hidden"
+      className="w-full bg-white py-[40px] sm:py-[56px] lg:py-[80px] overflow-hidden"
     >
       {/* Header Row */}
-      <div className="mx-auto max-w-[1200px] px-[20px] sm:px-[24px] lg:px-[60px] mb-[32px] lg:mb-[44px] flex items-end justify-between gap-[16px]">
+      <div className="mx-auto max-w-[1200px] px-[18px] sm:px-[24px] lg:px-[60px] mb-[24px] lg:mb-[44px] flex items-end justify-between gap-[12px]">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, amount: 0.4 }}
           transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
-          className="flex flex-col gap-[10px]"
+          className="flex flex-col gap-[6px] sm:gap-[10px]"
         >
-          <span className="font-sans text-[13px] sm:text-[14px] font-semibold uppercase tracking-[0.04em] text-[#0077B6]">
+          <span className="font-sans text-[12px] sm:text-[14px] font-semibold uppercase tracking-[0.04em] text-[#0077B6]">
             {siteData.testimonials.eyebrow}
           </span>
-          <h2 className="font-serif text-[28px] sm:text-[42px] font-normal leading-[1.2] tracking-[-0.02em] text-black">
+          <h2 className="font-serif text-[24px] sm:text-[38px] lg:text-[42px] font-normal leading-[1.2] tracking-[-0.02em] text-black [text-wrap:balance]">
             {siteData.testimonials.heading}
           </h2>
         </motion.div>
@@ -75,7 +75,7 @@ export function TestimonialsSection() {
       </div>
 
       {/* Horizontal Peeking Carousel Track */}
-      <div className="mx-auto max-w-[1200px] px-[20px] sm:px-[24px] lg:px-[60px]">
+      <div className="mx-auto max-w-[1200px] px-[18px] sm:px-[24px] lg:px-[60px]">
         <motion.div
           animate={{ x: `calc(-${activeIndex} * (min(100%, 1080px) + 20px))` }}
           transition={{ duration: 0.55, ease: [0.22, 1, 0.36, 1] }}
@@ -88,7 +88,7 @@ export function TestimonialsSection() {
             >
               {/* Left Lifestyle / Clinical Visual */}
               <div
-                className={`w-full h-[220px] sm:h-[380px] lg:h-[471px] rounded-[15px] overflow-hidden ${
+                className={`w-full h-[196px] sm:h-[360px] lg:h-[471px] rounded-[15px] overflow-hidden ${
                   item.bgClass || "bg-[#F2F5F5]"
                 }`}
               >
@@ -102,11 +102,11 @@ export function TestimonialsSection() {
               </div>
 
               {/* Right Pale Ice Details Card */}
-              <div className="relative w-full min-h-[300px] lg:h-[471px] rounded-[14px] bg-[#DFF9FF] p-[22px] sm:p-[32px] flex flex-col justify-between overflow-hidden">
-                <div className="flex flex-col gap-[18px] sm:gap-[24px] pb-[68px]">
+              <div className="relative w-full min-h-[250px] lg:h-[471px] rounded-[14px] bg-[#DFF9FF] p-[20px] sm:p-[32px] flex flex-col justify-between overflow-hidden">
+                <div className="flex flex-col gap-[14px] sm:gap-[24px] pb-[64px]">
                   {/* Stat + Sublabel */}
                   <div className="flex flex-col gap-[4px]">
-                    <span className="font-serif text-[34px] sm:text-[42px] font-normal leading-[1.15] text-black tracking-[-0.02em]">
+                    <span className="font-serif text-[32px] sm:text-[42px] font-normal leading-[1.12] text-black tracking-[-0.02em]">
                       {item.stat}
                     </span>
                     <span className="font-sans text-[13px] sm:text-[14px] font-normal text-black/60">
@@ -115,21 +115,21 @@ export function TestimonialsSection() {
                   </div>
 
                   {/* Quote */}
-                  <p className="font-sans text-[15px] sm:text-[18px] font-normal leading-[1.5] text-black">
+                  <p className="font-sans text-[14.5px] sm:text-[18px] font-normal leading-[1.5] text-black">
                     {item.quote}
                   </p>
                 </div>
 
                 {/* Bottom-Right White Inverted-Corner Notch */}
                 <InvertedNotch
-                  cornerSize={22}
-                  className="px-[20px] py-[14px] min-w-[165px]"
+                  cornerSize={20}
+                  className="px-[16px] sm:px-[20px] py-[10px] sm:py-[14px] min-w-[150px] sm:min-w-[165px]"
                 >
                   <div className="flex flex-col gap-[2px]">
-                    <span className="font-sans text-[19px] sm:text-[20px] font-medium leading-[1.2] text-black">
+                    <span className="font-sans text-[16px] sm:text-[20px] font-medium leading-[1.2] text-black">
                       {item.author}
                     </span>
-                    <span className="font-sans text-[14px] font-normal text-black/60">
+                    <span className="font-sans text-[12.5px] sm:text-[14px] font-normal text-black/60">
                       {item.department}
                     </span>
                   </div>

@@ -41,7 +41,7 @@ export default function VisitUsPage() {
 
       {/* 1. Hero & Glassmorphic Booking Form Section */}
       <section className="w-full bg-white">
-        <div className="relative w-full min-h-[640px] lg:min-h-[680px] overflow-hidden bg-[#03045E] flex items-end justify-center pt-[120px] lg:pt-[130px] pb-[44px] lg:pb-[52px] px-[20px] sm:px-[40px] lg:px-[52px]">
+        <div className="relative w-full min-h-[580px] lg:min-h-[680px] overflow-hidden bg-[#03045E] flex items-end justify-center pt-[96px] sm:pt-[118px] lg:pt-[130px] pb-[32px] lg:pb-[52px] px-[18px] sm:px-[40px] lg:px-[52px]">
           {/* Full-bleed consultation photo */}
           <motion.img
             initial={{ scale: 1.04, opacity: 0.85 }}
@@ -58,14 +58,14 @@ export default function VisitUsPage() {
             className="absolute inset-0"
             style={{
               backgroundImage:
-                "linear-gradient(rgba(0, 0, 0, 0) 23%, rgba(0, 0, 0, 0.5) 100%)",
+                "linear-gradient(rgba(0, 0, 0, 0.25) 0%, rgba(0, 0, 0, 0.65) 100%)",
             }}
           />
 
           {/* Content Row: Text (Left) + Form & Details (Right) */}
-          <div className="relative z-10 w-full max-w-[1200px] flex flex-col lg:flex-row justify-between items-start lg:items-end gap-[40px] lg:gap-[60px]">
+          <div className="relative z-10 w-full max-w-[1200px] flex flex-col lg:flex-row justify-between items-start lg:items-end gap-[28px] lg:gap-[60px]">
             {/* Left Column: H1 + Staggered Word-Reveal Subtitle */}
-            <div className="w-full max-w-[500px] flex flex-col items-start gap-[16px]">
+            <div className="w-full max-w-[500px] flex flex-col items-start gap-[12px] sm:gap-[16px]">
               <motion.h1
                 initial={{ opacity: 0, y: 22 }}
                 animate={{ opacity: 1, y: 0 }}
@@ -74,12 +74,12 @@ export default function VisitUsPage() {
                   delay: 0.1,
                   ease: [0.22, 1, 0.36, 1],
                 }}
-                className="font-serif text-[36px] sm:text-[44px] lg:text-[50px] font-normal leading-[1.2] text-white"
+                className="font-serif text-[28px] sm:text-[42px] lg:text-[50px] font-normal leading-[1.18] text-white [text-wrap:balance]"
               >
                 {hero.heading}
               </motion.h1>
 
-              <p className="font-sans text-[18px] sm:text-[20px] font-medium leading-[24px] tracking-[-0.4px] text-white/80">
+              <p className="font-sans text-[15px] sm:text-[19px] font-medium leading-[1.45] tracking-[-0.2px] text-white/85">
                 {subtitleWords.map((word, idx) => (
                   <motion.span
                     key={`${word}-${idx}`}

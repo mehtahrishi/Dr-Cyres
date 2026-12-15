@@ -17,30 +17,30 @@ export function VideosSection() {
   return (
     <section
       id="videos"
-      className="w-full bg-white py-[56px] lg:py-[80px] px-[20px] sm:px-[24px] lg:px-[60px]"
+      className="w-full bg-white py-[40px] sm:py-[56px] lg:py-[80px] px-[18px] sm:px-[24px] lg:px-[60px]"
     >
-      <div className="mx-auto max-w-[1200px] flex flex-col items-center gap-[32px] lg:gap-[40px]">
+      <div className="mx-auto max-w-[1200px] flex flex-col items-center gap-[24px] lg:gap-[40px]">
         {/* Header */}
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, amount: 0.4 }}
           transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
-          className="flex flex-col items-center text-center gap-[10px] max-w-[640px]"
+          className="flex flex-col items-center text-center gap-[8px] sm:gap-[10px] max-w-[640px]"
         >
-          <span className="font-sans text-[13px] sm:text-[14px] font-semibold uppercase tracking-[0.04em] text-[#0077B6]">
+          <span className="font-sans text-[12px] sm:text-[14px] font-semibold uppercase tracking-[0.04em] text-[#0077B6]">
             {siteData.videos.eyebrow}
           </span>
-          <h2 className="font-serif text-[28px] sm:text-[42px] font-normal leading-[1.2] tracking-[-0.02em] text-black">
+          <h2 className="font-serif text-[25px] sm:text-[38px] lg:text-[42px] font-normal leading-[1.2] tracking-[-0.02em] text-black [text-wrap:balance]">
             {siteData.videos.heading}
           </h2>
-          <p className="font-sans text-[15px] sm:text-[17px] font-normal leading-[1.5] text-black/70">
+          <p className="font-sans text-[14.5px] sm:text-[17px] font-normal leading-[1.5] text-black/70">
             {siteData.videos.subtitle}
           </p>
         </motion.div>
 
         {/* Category Filter Pills */}
-        <div className="flex flex-wrap items-center justify-center gap-[10px]">
+        <div className="flex flex-wrap items-center justify-center gap-[8px] sm:gap-[10px]">
           {categories.map((cat) => {
             const isActive = activeCategory === cat;
             return (
@@ -48,7 +48,7 @@ export function VideosSection() {
                 key={cat}
                 type="button"
                 onClick={() => setActiveCategory(cat)}
-                className={`px-[18px] py-[10px] rounded-[10px] font-sans text-[14px] font-medium transition-all duration-200 cursor-pointer ${
+                className={`px-[14px] py-[8px] sm:px-[18px] sm:py-[10px] rounded-[10px] font-sans text-[13px] sm:text-[14px] font-medium transition-all duration-200 cursor-pointer ${
                   isActive
                     ? "bg-[#03045E] text-white shadow-sm"
                     : "bg-[#DFF9FF] text-[#03045E] hover:bg-[#C6F1FC]"

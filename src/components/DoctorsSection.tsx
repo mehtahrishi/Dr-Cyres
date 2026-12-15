@@ -12,20 +12,20 @@ export function DoctorsSection() {
   return (
     <section
       id="doctors"
-      className="w-full bg-white pt-[64px] pb-[56px] lg:pt-[120px] lg:pb-[80px] overflow-hidden"
+      className="w-full bg-white pt-[40px] pb-[40px] sm:pt-[64px] sm:pb-[56px] lg:pt-[110px] lg:pb-[80px] overflow-hidden"
     >
-      <div className="mx-auto max-w-[1200px] px-[20px] sm:px-[24px] lg:px-[60px] flex flex-col items-center gap-[12px] mb-[36px] lg:mb-[60px]">
+      <div className="mx-auto max-w-[1200px] px-[18px] sm:px-[24px] lg:px-[60px] flex flex-col items-center gap-[10px] mb-[26px] lg:mb-[60px]">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, amount: 0.4 }}
           transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
-          className="flex flex-col items-center text-center gap-[10px]"
+          className="flex flex-col items-center text-center gap-[8px] sm:gap-[10px]"
         >
-          <span className="font-sans text-[13px] sm:text-[14px] font-semibold uppercase tracking-[0.04em] text-[#0077B6]">
+          <span className="font-sans text-[12px] sm:text-[14px] font-semibold uppercase tracking-[0.04em] text-[#0077B6]">
             {siteData.doctors.eyebrow}
           </span>
-          <h2 className="font-serif text-[28px] sm:text-[42px] font-normal leading-[1.2] tracking-[-0.02em] text-black">
+          <h2 className="font-serif text-[25px] sm:text-[38px] lg:text-[42px] font-normal leading-[1.2] tracking-[-0.02em] text-black [text-wrap:balance]">
             {siteData.doctors.heading}
           </h2>
         </motion.div>

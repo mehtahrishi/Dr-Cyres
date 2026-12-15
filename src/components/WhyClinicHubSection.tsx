@@ -24,7 +24,7 @@ export function WhyClinicHubSection() {
   return (
     <section id="why-us" className="w-full bg-white">
       <div
-        className="relative w-full overflow-hidden pt-[48px] pb-[56px] sm:pt-[60px] lg:pb-[100px] px-[16px] sm:px-[40px] lg:px-[60px]"
+        className="relative w-full overflow-hidden pt-[40px] pb-[44px] sm:pt-[60px] lg:pb-[100px] px-[16px] sm:px-[40px] lg:px-[60px]"
         style={{
           background:
             "linear-gradient(180deg, #0077B6 28%, #03045E 90%)",
@@ -59,12 +59,12 @@ export function WhyClinicHubSection() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, amount: 0.4 }}
             transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
-            className="flex flex-col items-center text-center gap-[12px] max-w-[560px] mb-[36px] sm:mb-[44px]"
+            className="flex flex-col items-center text-center gap-[8px] sm:gap-[12px] max-w-[560px] mb-[26px] sm:mb-[44px]"
           >
-            <span className="font-sans text-[14px] font-semibold uppercase tracking-[0.04em] text-white drop-shadow-[0_1px_6px_rgba(0,0,0,0.18)]">
+            <span className="font-sans text-[12px] sm:text-[14px] font-semibold uppercase tracking-[0.04em] text-white drop-shadow-[0_1px_6px_rgba(0,0,0,0.18)]">
               {siteData.whyClinicHub.eyebrow}
             </span>
-            <h2 className="font-serif text-[28px] sm:text-[42px] font-normal leading-[1.2] tracking-[-0.02em] text-white drop-shadow-[0_2px_12px_rgba(0,0,0,0.2)]">
+            <h2 className="font-serif text-[25px] sm:text-[38px] lg:text-[42px] font-normal leading-[1.2] tracking-[-0.02em] text-white drop-shadow-[0_2px_12px_rgba(0,0,0,0.2)] [text-wrap:balance]">
               {siteData.whyClinicHub.heading}
             </h2>
           </motion.div>

@@ -26,12 +26,12 @@ function SpecialtyCard({
   return (
     <motion.div
       style={{ rotate, x, y }}
-      className={`group relative h-[200px] ${
+      className={`group relative h-[156px] sm:h-[200px] ${
         item.size === "wide" ? "col-span-2" : "col-span-1"
       }`}
     >
       <div
-        className={`w-full h-full overflow-hidden rounded-[20px] ${
+        className={`w-full h-full overflow-hidden rounded-[16px] sm:rounded-[20px] ${
           item.bgClass || "bg-[#F5F7F7]"
         }`}
       >
@@ -40,16 +40,16 @@ function SpecialtyCard({
           alt={item.alt}
           className={`w-full h-full transition-transform duration-500 ease-out group-hover:scale-105 ${
             item.fit === "contain"
-              ? "object-contain p-[18px] pb-[42px]"
+              ? "object-contain p-[14px] pb-[36px] sm:p-[18px] sm:pb-[42px]"
               : "object-cover"
           }`}
         />
       </div>
       <InvertedNotch
-        cornerSize={20}
-        className="px-[12px] sm:px-[16px] py-[8px] sm:py-[10px]"
+        cornerSize={16}
+        className="px-[10px] sm:px-[16px] py-[6px] sm:py-[10px] max-w-[92%]"
       >
-        <span className="font-sans text-[13px] sm:text-[16px] font-medium leading-[1.2] text-black whitespace-nowrap">
+        <span className="font-sans text-[11.5px] sm:text-[15px] font-medium leading-[1.2] text-black block truncate">
           {item.title}
         </span>
       </InvertedNotch>
@@ -74,21 +74,21 @@ export function ExpertiseSection() {
   return (
     <section
       id="expertise"
-      className="w-full bg-white pt-[64px] pb-[56px] sm:pt-[96px] lg:pt-[120px] lg:pb-[80px] px-[16px] sm:px-[24px] lg:px-[60px] overflow-x-clip"
+      className="w-full bg-white pt-[40px] pb-[36px] sm:pt-[80px] lg:pt-[110px] lg:pb-[80px] px-[16px] sm:px-[24px] lg:px-[60px] overflow-x-clip"
     >
-      <div className="mx-auto max-w-[1200px] flex flex-col items-center gap-[32px] lg:gap-[40px]">
+      <div className="mx-auto max-w-[1200px] flex flex-col items-center gap-[24px] lg:gap-[40px]">
         {/* Section Header */}
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, amount: 0.4 }}
           transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
-          className="flex flex-col items-center text-center gap-[10px]"
+          className="flex flex-col items-center text-center gap-[8px] sm:gap-[10px]"
         >
-          <span className="font-sans text-[13px] sm:text-[14px] font-semibold uppercase tracking-[0.04em] text-[#0077B6]">
+          <span className="font-sans text-[12px] sm:text-[14px] font-semibold uppercase tracking-[0.04em] text-[#0077B6]">
             {siteData.expertise.eyebrow}
           </span>
-          <h2 className="font-serif text-[28px] sm:text-[42px] font-normal leading-[1.2] tracking-[-0.02em] text-black">
+          <h2 className="font-serif text-[25px] sm:text-[38px] lg:text-[42px] font-normal leading-[1.2] tracking-[-0.02em] text-black [text-wrap:balance]">
             {siteData.expertise.heading}
           </h2>
         </motion.div>
@@ -129,16 +129,16 @@ export function ExpertiseSection() {
             whileInView={{ opacity: 1, scale: 1 }}
             viewport={{ once: true, amount: 0.3 }}
             transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
-            className="rounded-[20px] bg-gradient-to-b from-[#EFFCFF] to-[#DFF9FF] px-[28px] py-[44px] flex flex-col items-center justify-center text-center gap-[24px] min-h-[340px] lg:min-h-[415px]"
+            className="rounded-[18px] sm:rounded-[20px] bg-gradient-to-b from-[#EFFCFF] to-[#DFF9FF] px-[22px] py-[28px] sm:px-[28px] sm:py-[44px] flex flex-col items-center justify-center text-center gap-[18px] sm:gap-[24px] min-h-[250px] sm:min-h-[340px] lg:min-h-[415px]"
           >
             <img
               src={siteData.brand.crossMark}
               alt="ClinicHub medical cross emblem"
               width={59}
               height={59}
-              className="w-[59px] h-[59px] object-contain"
+              className="w-[46px] h-[46px] sm:w-[59px] sm:h-[59px] object-contain"
             />
-            <h3 className="font-serif text-[28px] sm:text-[32px] font-normal leading-[38.4px] tracking-[-0.02em] text-black max-w-[300px]">
+            <h3 className="font-serif text-[23px] sm:text-[32px] font-normal leading-[1.25] sm:leading-[38.4px] tracking-[-0.02em] text-black max-w-[300px] [text-wrap:balance]">
               {siteData.expertise.centerCard.heading}
             </h3>
             <Link

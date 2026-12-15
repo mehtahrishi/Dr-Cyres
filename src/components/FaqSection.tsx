@@ -21,29 +21,29 @@ export function FaqSection() {
   return (
     <section
       id="faq"
-      className="w-full bg-white py-[56px] lg:pt-[80px] lg:pb-[120px] px-[20px] sm:px-[24px] lg:px-[60px]"
+      className="w-full bg-white py-[40px] sm:py-[56px] lg:pt-[80px] lg:pb-[120px] px-[18px] sm:px-[24px] lg:px-[60px]"
     >
-      <div className="mx-auto max-w-[1200px] grid grid-cols-1 lg:grid-cols-[0.82fr_1.18fr] gap-[40px] lg:gap-[64px] items-start">
+      <div className="mx-auto max-w-[1200px] grid grid-cols-1 lg:grid-cols-[0.82fr_1.18fr] gap-[32px] lg:gap-[64px] items-start">
         {/* Left Column: Pale Ice Book an Appointment CTA Card */}
         <motion.div
           initial={{ opacity: 0, y: 24 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, amount: 0.3 }}
           transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
-          className="relative w-full min-h-[320px] sm:min-h-[380px] lg:min-h-[430px] rounded-[20px] bg-gradient-to-b from-[#EFFCFF] to-[#DFF9FF] p-[26px] sm:p-[38px] flex flex-col justify-between overflow-hidden"
+          className="relative w-full min-h-[250px] sm:min-h-[360px] lg:min-h-[430px] rounded-[20px] bg-gradient-to-b from-[#EFFCFF] to-[#DFF9FF] p-[22px] sm:p-[38px] flex flex-col justify-between overflow-hidden"
         >
-          <div className="flex flex-col items-start gap-[20px] pb-[64px]">
+          <div className="flex flex-col items-start gap-[14px] sm:gap-[20px] pb-[56px] sm:pb-[64px]">
             <img
               src={siteData.brand.crossMark}
               alt="ClinicHub medical cross emblem"
               width={59}
               height={59}
-              className="w-[59px] h-[59px] object-contain"
+              className="w-[46px] h-[46px] sm:w-[59px] sm:h-[59px] object-contain"
             />
-            <h3 className="font-serif text-[30px] sm:text-[32px] font-normal leading-[38.4px] tracking-[-0.02em] text-[#03045E]">
+            <h3 className="font-serif text-[24px] sm:text-[32px] font-normal leading-[1.22] sm:leading-[38.4px] tracking-[-0.02em] text-[#03045E] [text-wrap:balance]">
               {siteData.faq.ctaCard.heading}
             </h3>
-            <p className="font-sans text-[16px] sm:text-[17px] font-normal leading-[1.5] text-[#03045E]/80 max-w-[290px]">
+            <p className="font-sans text-[15px] sm:text-[17px] font-normal leading-[1.5] text-[#03045E]/80 max-w-[290px]">
               {siteData.faq.ctaCard.subtitle}
             </p>
           </div>
@@ -63,18 +63,18 @@ export function FaqSection() {
         </motion.div>
 
         {/* Right Column: FAQ Header + 5 Stacked Accordion Items */}
-        <div className="flex flex-col gap-[32px]">
+        <div className="flex flex-col gap-[24px] sm:gap-[32px]">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, amount: 0.4 }}
             transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
-            className="flex flex-col gap-[10px]"
+            className="flex flex-col gap-[8px] sm:gap-[10px]"
           >
-            <span className="font-sans text-[14px] font-semibold uppercase tracking-[0.04em] text-[#0077B6]">
+            <span className="font-sans text-[12px] sm:text-[14px] font-semibold uppercase tracking-[0.04em] text-[#0077B6]">
               {siteData.faq.eyebrow}
             </span>
-            <h2 className="font-serif text-[28px] sm:text-[42px] font-normal leading-[1.2] tracking-[-0.02em] text-black">
+            <h2 className="font-serif text-[25px] sm:text-[38px] lg:text-[42px] font-normal leading-[1.2] tracking-[-0.02em] text-black [text-wrap:balance]">
               {siteData.faq.heading}
             </h2>
           </motion.div>

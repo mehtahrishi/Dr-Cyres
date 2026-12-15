@@ -118,7 +118,7 @@ export function ServiceProcedurePage({ data }: { data: ServicePageData }) {
 
       {/* 1. Full-Bleed Hero (exact Home Hero visual language) */}
       <section className="w-full bg-white">
-        <div className="relative w-full min-h-[540px] sm:min-h-[600px] lg:h-[660px] overflow-hidden bg-[#03045E] flex flex-col justify-end">
+        <div className="relative w-full min-h-[460px] sm:min-h-[580px] lg:h-[660px] overflow-hidden bg-[#03045E] flex flex-col justify-end">
           <motion.img
             initial={{ scale: 1.04, opacity: 0.85 }}
             animate={{ scale: 1, opacity: 1 }}
@@ -131,18 +131,18 @@ export function ServiceProcedurePage({ data }: { data: ServicePageData }) {
           {/* Neutral dark gradient scrim matching Home Hero */}
           <div
             aria-hidden="true"
-            className="absolute inset-0 bg-gradient-to-t from-black/75 via-black/30 to-black/15"
+            className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/35 to-black/20"
           />
 
           {/* Bottom-pinned content */}
-          <div className="relative z-10 w-full pt-[110px] lg:pt-[120px] px-[20px] sm:px-[40px] lg:px-[60px] pb-[36px] sm:pb-[48px] lg:pb-[60px]">
-            <div className="mx-auto w-full max-w-[1200px] flex flex-col items-start gap-[16px] sm:gap-[20px]">
+          <div className="relative z-10 w-full pt-[92px] sm:pt-[110px] lg:pt-[120px] px-[18px] sm:px-[40px] lg:px-[60px] pb-[28px] sm:pb-[48px] lg:pb-[60px]">
+            <div className="mx-auto w-full max-w-[1200px] flex flex-col items-start gap-[12px] sm:gap-[18px]">
               {/* 5-Star Review & Procedure Badge */}
               <motion.div
                 initial={{ opacity: 0, y: 16 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.6, delay: 0.12, ease: [0.22, 1, 0.36, 1] }}
-                className="flex flex-wrap items-center gap-[8px] sm:gap-[12px]"
+                className="flex flex-col sm:flex-row sm:flex-wrap items-start sm:items-center gap-[6px] sm:gap-[12px]"
               >
                 <div
                   className="flex items-center gap-[3px]"
@@ -151,8 +151,8 @@ export function ServiceProcedurePage({ data }: { data: ServicePageData }) {
                   {Array.from({ length: 5 }).map((_, idx) => (
                     <svg
                       key={idx}
-                      width="15"
-                      height="15"
+                      width="14"
+                      height="14"
                       viewBox="0 0 24 24"
                       fill="#FFD942"
                       xmlns="http://www.w3.org/2000/svg"
@@ -165,7 +165,7 @@ export function ServiceProcedurePage({ data }: { data: ServicePageData }) {
                   className="hidden sm:inline-block h-[16px] w-[1px] bg-white/35"
                   aria-hidden="true"
                 />
-                <span className="font-sans text-[13px] sm:text-[16px] font-medium leading-[1.3] text-white">
+                <span className="font-sans text-[12px] sm:text-[15px] font-medium leading-[1.35] text-white/90">
                   {data.ratingText}
                 </span>
               </motion.div>
@@ -175,7 +175,7 @@ export function ServiceProcedurePage({ data }: { data: ServicePageData }) {
                 initial={{ opacity: 0, y: 22 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.7, delay: 0.2, ease: [0.22, 1, 0.36, 1] }}
-                className="max-w-[720px] font-serif text-[32px] sm:text-[44px] lg:text-[52px] font-normal leading-[1.18] text-white tracking-[-0.01em]"
+                className="max-w-[720px] font-serif text-[28px] sm:text-[44px] lg:text-[52px] font-normal leading-[1.16] text-white tracking-[-0.01em] [text-wrap:balance]"
               >
                 {data.title}
               </motion.h1>
@@ -184,7 +184,7 @@ export function ServiceProcedurePage({ data }: { data: ServicePageData }) {
                 initial={{ opacity: 0, y: 16 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.65, delay: 0.28, ease: [0.22, 1, 0.36, 1] }}
-                className="max-w-[600px] font-sans text-[16px] sm:text-[18px] leading-[1.55] text-white/85"
+                className="max-w-[600px] font-sans text-[14.5px] sm:text-[17px] leading-[1.5] text-white/85"
               >
                 {data.subtitle}
               </motion.p>
@@ -194,7 +194,7 @@ export function ServiceProcedurePage({ data }: { data: ServicePageData }) {
       </section>
 
       {/* 2. White 3-Column Metrics Strip (exact MetricsSection style) */}
-      <section className="w-full bg-white py-[40px] px-[24px] lg:px-[60px]">
+      <section className="w-full bg-white py-[20px] sm:py-[36px] px-[18px] sm:px-[24px] lg:px-[60px]">
         <div className="mx-auto max-w-[1200px] grid grid-cols-1 md:grid-cols-3 divide-y md:divide-y-0 md:divide-x divide-black/10">
           {data.metrics.map((metric, idx) => (
             <motion.div
@@ -207,12 +207,12 @@ export function ServiceProcedurePage({ data }: { data: ServicePageData }) {
                 delay: idx * 0.1,
                 ease: [0.22, 1, 0.36, 1],
               }}
-              className="flex items-center justify-center gap-[18px] py-[20px] md:py-[6px] px-[20px]"
+              className="flex items-center justify-start md:justify-center gap-[16px] sm:gap-[18px] py-[14px] md:py-[6px] px-[8px] md:px-[20px]"
             >
-              <span className="font-serif text-[38px] lg:text-[46px] font-normal leading-[1.15] text-black tracking-[-0.02em] whitespace-nowrap">
+              <span className="font-serif text-[32px] sm:text-[42px] lg:text-[46px] font-normal leading-[1.1] text-black tracking-[-0.02em] whitespace-nowrap min-w-[96px] md:min-w-0">
                 {metric.value}
               </span>
-              <p className="font-sans text-[14px] font-normal leading-[19.6px] text-[#03045E] whitespace-pre-line">
+              <p className="font-sans text-[13.5px] sm:text-[14px] font-normal leading-[1.4] text-[#03045E] whitespace-pre-line">
                 {metric.label}
               </p>
             </motion.div>
@@ -224,9 +224,9 @@ export function ServiceProcedurePage({ data }: { data: ServicePageData }) {
       <section className="w-full bg-[#03045E] overflow-hidden">
         <div
           ref={statementRef}
-          className="px-[20px] sm:px-[48px] lg:px-[60px] py-[56px] lg:py-[88px] flex items-center justify-center"
+          className="px-[18px] sm:px-[48px] lg:px-[60px] py-[40px] lg:py-[88px] flex items-center justify-center"
         >
-          <p className="mx-auto max-w-[920px] text-center font-serif text-[22px] sm:text-[32px] lg:text-[40px] font-normal leading-[1.35] text-white">
+          <p className="mx-auto max-w-[920px] text-center font-serif text-[20px] sm:text-[32px] lg:text-[40px] font-normal leading-[1.35] text-white [text-wrap:balance]">
             {words.map((word, idx) => {
               const start = idx / words.length;
               const end = Math.min(1, start + 1 / words.length + 0.08);
@@ -244,20 +244,20 @@ export function ServiceProcedurePage({ data }: { data: ServicePageData }) {
       </section>
 
       {/* 4. Overview & Surgeon Context */}
-      <section className="w-full bg-white py-[56px] lg:py-[84px] px-[20px] sm:px-[40px] lg:px-[60px]">
-        <div className="mx-auto max-w-[1200px] grid grid-cols-1 lg:grid-cols-[1.15fr_0.85fr] gap-[36px] lg:gap-[56px] items-center">
-          <div className="flex flex-col gap-[16px]">
-            <span className="font-sans text-[13px] sm:text-[14px] font-semibold uppercase tracking-[0.04em] text-[#0077B6]">
+      <section className="w-full bg-white py-[40px] sm:py-[56px] lg:py-[84px] px-[18px] sm:px-[40px] lg:px-[60px]">
+        <div className="mx-auto max-w-[1200px] grid grid-cols-1 lg:grid-cols-[1.15fr_0.85fr] gap-[28px] lg:gap-[56px] items-center">
+          <div className="flex flex-col gap-[12px] sm:gap-[16px]">
+            <span className="font-sans text-[12px] sm:text-[14px] font-semibold uppercase tracking-[0.04em] text-[#0077B6]">
               {data.overviewEyebrow}
             </span>
-            <h2 className="font-serif text-[28px] sm:text-[40px] font-normal leading-[1.2] tracking-[-0.02em] text-black">
+            <h2 className="font-serif text-[25px] sm:text-[38px] lg:text-[40px] font-normal leading-[1.2] tracking-[-0.02em] text-black [text-wrap:balance]">
               {data.overviewHeading}
             </h2>
-            <div className="flex flex-col gap-[14px] mt-[4px]">
+            <div className="flex flex-col gap-[12px] mt-[2px]">
               {data.overviewParagraphs.map((para, idx) => (
                 <p
                   key={idx}
-                  className="font-sans text-[16px] sm:text-[17px] leading-[1.65] text-black/80"
+                  className="font-sans text-[15px] sm:text-[17px] leading-[1.6] text-black/80"
                 >
                   {para}
                 </p>
@@ -281,18 +281,18 @@ export function ServiceProcedurePage({ data }: { data: ServicePageData }) {
       </section>
 
       {/* 5. How the Procedure Works — 3 Side-by-Side Eye Diagram Cards (exact HowItWorksSection style) */}
-      <section className="w-full bg-white pb-[56px] lg:pb-[84px] px-[20px] sm:px-[24px] lg:px-[60px]">
-        <div className="mx-auto max-w-[1200px] flex flex-col gap-[32px] lg:gap-[44px]">
-          <div className="flex flex-col items-center text-center gap-[10px]">
-            <span className="font-sans text-[13px] sm:text-[14px] font-semibold uppercase tracking-[0.04em] text-[#0077B6]">
+      <section className="w-full bg-white pb-[40px] sm:pb-[56px] lg:pb-[84px] px-[18px] sm:px-[24px] lg:px-[60px]">
+        <div className="mx-auto max-w-[1200px] flex flex-col gap-[24px] lg:gap-[44px]">
+          <div className="flex flex-col items-center text-center gap-[8px] sm:gap-[10px]">
+            <span className="font-sans text-[12px] sm:text-[14px] font-semibold uppercase tracking-[0.04em] text-[#0077B6]">
               {data.stepsEyebrow}
             </span>
-            <h2 className="font-serif text-[28px] sm:text-[40px] font-normal leading-[1.2] tracking-[-0.02em] text-black">
+            <h2 className="font-serif text-[25px] sm:text-[38px] lg:text-[40px] font-normal leading-[1.2] tracking-[-0.02em] text-black [text-wrap:balance]">
               {data.stepsHeading}
             </h2>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-[20px] lg:gap-[28px]">
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-[14px] sm:gap-[20px] lg:gap-[28px]">
             {data.steps.map((step, index) => (
               <motion.div
                 key={step.step}
@@ -304,9 +304,9 @@ export function ServiceProcedurePage({ data }: { data: ServicePageData }) {
                   delay: index * 0.08,
                   ease: [0.22, 1, 0.36, 1],
                 }}
-                className="group flex flex-col items-start gap-[16px] bg-[#F7FAFC] border border-black/[0.06] rounded-[18px] p-[24px] lg:p-[28px]"
+                className="group flex flex-row md:flex-col items-start gap-[16px] bg-[#F7FAFC] border border-black/[0.06] rounded-[16px] sm:rounded-[18px] p-[18px] sm:p-[24px] lg:p-[28px]"
               >
-                <div className="w-[100px] h-[100px] lg:w-[116px] lg:h-[116px] flex items-center justify-center">
+                <div className="w-[68px] h-[68px] sm:w-[96px] sm:h-[96px] lg:w-[116px] lg:h-[116px] shrink-0 flex items-center justify-center">
                   <img
                     src={
                       step.illustration ||
@@ -319,14 +319,14 @@ export function ServiceProcedurePage({ data }: { data: ServicePageData }) {
                   />
                 </div>
 
-                <div className="flex flex-col gap-[8px] text-left">
-                  <span className="font-sans text-[12px] font-semibold uppercase tracking-[0.05em] text-[#0077B6]">
+                <div className="flex flex-col gap-[6px] sm:gap-[8px] text-left">
+                  <span className="font-sans text-[11.5px] sm:text-[12px] font-semibold uppercase tracking-[0.05em] text-[#0077B6]">
                     {step.step}
                   </span>
-                  <h3 className="font-serif text-[24px] lg:text-[26px] font-normal leading-[1.2] tracking-[-0.02em] text-black">
+                  <h3 className="font-serif text-[21px] sm:text-[24px] lg:text-[26px] font-normal leading-[1.2] tracking-[-0.02em] text-black">
                     {step.title}
                   </h3>
-                  <p className="font-sans text-[15px] lg:text-[16px] font-normal leading-[1.55] text-black/80">
+                  <p className="font-sans text-[14.5px] sm:text-[15px] lg:text-[16px] font-normal leading-[1.5] text-black/80">
                     {step.description}
                   </p>
                 </div>
@@ -339,7 +339,7 @@ export function ServiceProcedurePage({ data }: { data: ServicePageData }) {
       {/* 6. Why Choose This Procedure — Frosted Bento Cards Over Blue Gradient (exact WhyClinicHubSection style) */}
       <section className="w-full bg-white">
         <div
-          className="relative w-full overflow-hidden py-[56px] lg:py-[88px] px-[16px] sm:px-[40px] lg:px-[60px]"
+          className="relative w-full overflow-hidden py-[40px] sm:py-[56px] lg:py-[88px] px-[16px] sm:px-[40px] lg:px-[60px]"
           style={{
             background: "linear-gradient(180deg, #0077B6 28%, #03045E 90%)",
           }}
@@ -364,19 +364,19 @@ export function ServiceProcedurePage({ data }: { data: ServicePageData }) {
           </div>
 
           <div className="relative z-10 mx-auto max-w-[1100px] flex flex-col items-center gap-[36px] lg:gap-[44px]">
-            <div className="flex flex-col items-center text-center gap-[12px] max-w-[600px]">
-              <span className="font-sans text-[14px] font-semibold uppercase tracking-[0.04em] text-white drop-shadow-[0_1px_6px_rgba(0,0,0,0.18)]">
+            <div className="flex flex-col items-center text-center gap-[8px] sm:gap-[12px] max-w-[600px]">
+              <span className="font-sans text-[12px] sm:text-[14px] font-semibold uppercase tracking-[0.04em] text-white drop-shadow-[0_1px_6px_rgba(0,0,0,0.18)]">
                 {data.whyEyebrow}
               </span>
-              <h2 className="font-serif text-[28px] sm:text-[42px] font-normal leading-[1.2] tracking-[-0.02em] text-white drop-shadow-[0_2px_12px_rgba(0,0,0,0.2)]">
+              <h2 className="font-serif text-[25px] sm:text-[38px] lg:text-[42px] font-normal leading-[1.2] tracking-[-0.02em] text-white drop-shadow-[0_2px_12px_rgba(0,0,0,0.2)] [text-wrap:balance]">
                 {data.whyHeading}
               </h2>
             </div>
 
-            <div className="w-full grid grid-cols-1 lg:grid-cols-2 gap-[16px]">
+            <div className="w-full grid grid-cols-1 lg:grid-cols-2 gap-[14px] sm:gap-[16px]">
               {/* Key Advantages */}
-              <div className="rounded-[18px] bg-[#000137]/45 backdrop-blur-[8px] border border-white/15 p-[28px] lg:p-[34px] flex flex-col gap-[20px]">
-                <h3 className="font-serif text-[24px] sm:text-[28px] font-normal leading-[1.2] text-white">
+              <div className="rounded-[18px] bg-[#000137]/45 backdrop-blur-[8px] border border-white/15 p-[22px] sm:p-[28px] lg:p-[34px] flex flex-col gap-[16px] sm:gap-[20px]">
+                <h3 className="font-serif text-[22px] sm:text-[28px] font-normal leading-[1.2] text-white">
                   {data.benefitsHeading}
                 </h3>
                 <ul className="flex flex-col gap-[14px]">
@@ -395,8 +395,8 @@ export function ServiceProcedurePage({ data }: { data: ServicePageData }) {
               </div>
 
               {/* Ideal Candidates */}
-              <div className="rounded-[18px] bg-[#000137]/45 backdrop-blur-[8px] border border-white/15 p-[28px] lg:p-[34px] flex flex-col gap-[20px]">
-                <h3 className="font-serif text-[24px] sm:text-[28px] font-normal leading-[1.2] text-white">
+              <div className="rounded-[18px] bg-[#000137]/45 backdrop-blur-[8px] border border-white/15 p-[22px] sm:p-[28px] lg:p-[34px] flex flex-col gap-[16px] sm:gap-[20px]">
+                <h3 className="font-serif text-[22px] sm:text-[28px] font-normal leading-[1.2] text-white">
                   {data.candidatesHeading}
                 </h3>
                 <ul className="flex flex-col gap-[14px]">
@@ -438,13 +438,13 @@ export function ServiceProcedurePage({ data }: { data: ServicePageData }) {
       </section>
 
       {/* 7. Explore Other Glaucoma Services */}
-      <section className="w-full bg-[#F7FAFC] py-[52px] lg:py-[72px] px-[20px] sm:px-[40px] lg:px-[60px]">
-        <div className="mx-auto max-w-[1200px] flex flex-col gap-[28px]">
+      <section className="w-full bg-[#F7FAFC] py-[40px] sm:py-[52px] lg:py-[72px] px-[18px] sm:px-[40px] lg:px-[60px]">
+        <div className="mx-auto max-w-[1200px] flex flex-col gap-[22px] sm:gap-[28px]">
           <div className="flex flex-col gap-[6px]">
-            <span className="font-sans text-[13px] font-semibold uppercase tracking-[0.04em] text-[#0077B6]">
+            <span className="font-sans text-[12px] sm:text-[13px] font-semibold uppercase tracking-[0.04em] text-[#0077B6]">
               OTHER GLAUCOMA SURGERIES
             </span>
-            <h2 className="font-serif text-[26px] sm:text-[36px] font-normal leading-[1.2] text-black">
+            <h2 className="font-serif text-[24px] sm:text-[36px] font-normal leading-[1.2] text-black [text-wrap:balance]">
               Compare Our Minimally Invasive Glaucoma Options
             </h2>
           </div>
@@ -475,28 +475,28 @@ export function ServiceProcedurePage({ data }: { data: ServicePageData }) {
       </section>
 
       {/* 8. FAQ Section with Signature Pale-Ice Inverted-Notch CTA Card (exact FaqSection style) */}
-      <section className="w-full bg-white py-[56px] lg:pt-[80px] lg:pb-[104px] px-[20px] sm:px-[24px] lg:px-[60px]">
-        <div className="mx-auto max-w-[1200px] grid grid-cols-1 lg:grid-cols-[0.82fr_1.18fr] gap-[40px] lg:gap-[64px] items-start">
+      <section className="w-full bg-white py-[40px] sm:py-[56px] lg:pt-[80px] lg:pb-[104px] px-[18px] sm:px-[24px] lg:px-[60px]">
+        <div className="mx-auto max-w-[1200px] grid grid-cols-1 lg:grid-cols-[0.82fr_1.18fr] gap-[32px] lg:gap-[64px] items-start">
           {/* Left Pale-Ice CTA Card */}
           <motion.div
             initial={{ opacity: 0, y: 24 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, amount: 0.3 }}
             transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
-            className="relative w-full min-h-[320px] sm:min-h-[380px] lg:min-h-[420px] rounded-[20px] bg-gradient-to-b from-[#EFFCFF] to-[#DFF9FF] p-[26px] sm:p-[38px] flex flex-col justify-between overflow-hidden"
+            className="relative w-full min-h-[250px] sm:min-h-[360px] lg:min-h-[420px] rounded-[20px] bg-gradient-to-b from-[#EFFCFF] to-[#DFF9FF] p-[22px] sm:p-[38px] flex flex-col justify-between overflow-hidden"
           >
-            <div className="flex flex-col items-start gap-[20px] pb-[64px]">
+            <div className="flex flex-col items-start gap-[14px] sm:gap-[20px] pb-[56px] sm:pb-[64px]">
               <img
                 src={siteData.brand.crossMark}
                 alt="International Eye Centre emblem"
                 width={59}
                 height={59}
-                className="w-[59px] h-[59px] object-contain"
+                className="w-[46px] h-[46px] sm:w-[59px] sm:h-[59px] object-contain"
               />
-              <h3 className="font-serif text-[30px] sm:text-[32px] font-normal leading-[38.4px] tracking-[-0.02em] text-[#03045E]">
+              <h3 className="font-serif text-[24px] sm:text-[32px] font-normal leading-[1.22] sm:leading-[38.4px] tracking-[-0.02em] text-[#03045E] [text-wrap:balance]">
                 {siteData.faq.ctaCard.heading}
               </h3>
-              <p className="font-sans text-[16px] sm:text-[17px] font-normal leading-[1.5] text-[#03045E]/80 max-w-[290px]">
+              <p className="font-sans text-[15px] sm:text-[17px] font-normal leading-[1.5] text-[#03045E]/80 max-w-[290px]">
                 {siteData.faq.ctaCard.subtitle}
               </p>
             </div>
@@ -518,12 +518,12 @@ export function ServiceProcedurePage({ data }: { data: ServicePageData }) {
           </motion.div>
 
           {/* Right FAQ Accordion */}
-          <div className="flex flex-col gap-[32px]">
-            <div className="flex flex-col gap-[10px]">
-              <span className="font-sans text-[14px] font-semibold uppercase tracking-[0.04em] text-[#0077B6]">
+          <div className="flex flex-col gap-[24px] sm:gap-[32px]">
+            <div className="flex flex-col gap-[8px] sm:gap-[10px]">
+              <span className="font-sans text-[12px] sm:text-[14px] font-semibold uppercase tracking-[0.04em] text-[#0077B6]">
                 {data.faqEyebrow}
               </span>
-              <h2 className="font-serif text-[28px] sm:text-[42px] font-normal leading-[1.2] tracking-[-0.02em] text-black">
+              <h2 className="font-serif text-[25px] sm:text-[38px] lg:text-[42px] font-normal leading-[1.2] tracking-[-0.02em] text-black [text-wrap:balance]">
                 {data.faqHeading}
               </h2>
             </div>

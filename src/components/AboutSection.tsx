@@ -37,9 +37,9 @@ export function AboutSection() {
         {/* Top Half: Word-by-Word Scroll Reveal Editorial Statement */}
         <div
           ref={statementRef}
-          className="px-[20px] sm:px-[48px] lg:px-[60px] pt-[52px] pb-[20px] lg:pt-[96px] lg:pb-[32px] flex items-center justify-center"
+          className="px-[18px] sm:px-[48px] lg:px-[60px] pt-[38px] pb-[10px] lg:pt-[96px] lg:pb-[32px] flex items-center justify-center"
         >
-          <p className="mx-auto max-w-[920px] text-center font-serif text-[22px] sm:text-[32px] lg:text-[40px] font-normal leading-[1.35] text-white">
+          <p className="mx-auto max-w-[920px] text-center font-serif text-[20px] sm:text-[32px] lg:text-[40px] font-normal leading-[1.35] text-white [text-wrap:balance]">
             {words.map((word, idx) => {
               const start = idx / words.length;
               const end = Math.min(1, start + 1 / words.length + 0.08);
@@ -56,7 +56,7 @@ export function AboutSection() {
         </div>
 
         {/* Bottom Half: Circular Orbit of 6 Photos Around Centered H2 */}
-        <div className="relative px-[20px] py-[40px] sm:py-[64px] lg:py-[72px] min-h-0 md:min-h-[700px] lg:min-h-[790px] flex items-center justify-center overflow-hidden">
+        <div className="relative px-[18px] pt-[20px] pb-[40px] sm:py-[64px] lg:py-[72px] min-h-0 md:min-h-[700px] lg:min-h-[790px] flex items-center justify-center overflow-hidden">
           {/* Desktop / Tablet Circular Orbit Ring */}
           <div
             aria-hidden="true"
@@ -99,14 +99,14 @@ export function AboutSection() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, amount: 0.4 }}
             transition={{ duration: 0.7, ease: [0.22, 1, 0.36, 1] }}
-            className="relative z-10 max-w-[380px] lg:max-w-[420px] text-center"
+            className="relative z-10 max-w-[340px] sm:max-w-[380px] lg:max-w-[420px] text-center"
           >
-            <h2 className="font-serif text-[34px] sm:text-[38px] lg:text-[42px] font-normal leading-[1.2] tracking-[-0.84px] text-white">
+            <h2 className="font-serif text-[24px] sm:text-[36px] lg:text-[42px] font-normal leading-[1.22] tracking-[-0.02em] text-white [text-wrap:balance]">
               {siteData.about.heading}
             </h2>
 
             {/* Mobile Photo Grid Fallback */}
-            <div className="mt-[36px] grid grid-cols-3 gap-[10px] md:hidden">
+            <div className="mt-[24px] grid grid-cols-3 gap-[8px] md:hidden">
               {orbitImages.map((img) => (
                 <img
                   key={img.src}

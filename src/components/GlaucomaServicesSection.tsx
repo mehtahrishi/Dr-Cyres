@@ -57,18 +57,18 @@ export function GlaucomaServicesSection() {
   return (
     <section
       id="services"
-      className="w-full bg-white py-[56px] lg:py-[88px] px-[20px] sm:px-[24px] lg:px-[60px]"
+      className="w-full bg-white py-[40px] sm:py-[56px] lg:py-[88px] px-[18px] sm:px-[24px] lg:px-[60px]"
     >
-      <div className="mx-auto max-w-[1200px] flex flex-col gap-[36px] lg:gap-[48px]">
+      <div className="mx-auto max-w-[1200px] flex flex-col gap-[26px] lg:gap-[48px]">
         {/* Section Header */}
-        <div className="flex flex-col items-center text-center gap-[10px]">
-          <span className="font-sans text-[13px] sm:text-[14px] font-semibold uppercase tracking-[0.04em] text-[#0077B6]">
+        <div className="flex flex-col items-center text-center gap-[8px] sm:gap-[10px]">
+          <span className="font-sans text-[12px] sm:text-[14px] font-semibold uppercase tracking-[0.04em] text-[#0077B6]">
             OUR GLAUCOMA SURGERIES
           </span>
-          <h2 className="font-serif text-[28px] sm:text-[42px] font-normal leading-[1.2] tracking-[-0.02em] text-black max-w-[680px]">
+          <h2 className="font-serif text-[25px] sm:text-[38px] lg:text-[42px] font-normal leading-[1.2] tracking-[-0.02em] text-black max-w-[680px] [text-wrap:balance]">
             Three Minimally Invasive Ways to Lower Eye Pressure
           </h2>
-          <p className="font-sans text-[16px] sm:text-[17px] leading-[1.55] text-black/70 max-w-[620px]">
+          <p className="font-sans text-[15px] sm:text-[17px] leading-[1.5] text-black/70 max-w-[620px]">
             Explore each procedure below to see how Dr. Cyres K. Mehta tailors
             stent-based and implant-free glaucoma surgery to your eye.
           </p>
@@ -107,15 +107,15 @@ export function GlaucomaServicesSection() {
                   />
                 </div>
 
-                <div className="flex flex-col flex-1 justify-between gap-[16px] p-[22px] lg:p-[26px]">
-                  <div className="flex flex-col gap-[8px]">
-                    <span className="font-sans text-[12px] font-semibold uppercase tracking-[0.05em] text-[#0077B6]">
+                <div className="flex flex-col flex-1 justify-between gap-[14px] p-[18px] sm:p-[22px] lg:p-[26px]">
+                  <div className="flex flex-col gap-[6px] sm:gap-[8px]">
+                    <span className="font-sans text-[11.5px] sm:text-[12px] font-semibold uppercase tracking-[0.05em] text-[#0077B6]">
                       {service.badge}
                     </span>
-                    <h3 className="font-serif text-[22px] lg:text-[24px] font-normal leading-[1.25] text-black group-hover:text-[#0077B6] transition-colors">
+                    <h3 className="font-serif text-[20px] sm:text-[22px] lg:text-[24px] font-normal leading-[1.22] text-black group-hover:text-[#0077B6] transition-colors [text-wrap:balance]">
                       {service.title}
                     </h3>
-                    <p className="font-sans text-[15px] leading-[1.55] text-black/75">
+                    <p className="font-sans text-[14.5px] sm:text-[15px] leading-[1.5] text-black/75">
                       {service.description}
                     </p>
                   </div>
