@@ -74,7 +74,7 @@ export function ExpertiseSection() {
   return (
     <section
       id="expertise"
-      className="w-full bg-white pt-[40px] pb-[36px] sm:pt-[80px] lg:pt-[110px] lg:pb-[80px] px-[16px] sm:px-[24px] lg:px-[60px] overflow-x-clip"
+      className="w-full bg-white pt-[32px] pb-[16px] sm:pt-[44px] sm:pb-[20px] lg:pt-[48px] lg:pb-[20px] px-[16px] sm:px-[24px] lg:px-[60px] overflow-x-clip"
     >
       <div className="mx-auto max-w-[1200px] flex flex-col items-center gap-[24px] lg:gap-[40px]">
         {/* Section Header */}

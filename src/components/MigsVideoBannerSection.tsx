@@ -7,7 +7,7 @@ import { siteData } from "@/data/siteData";
 
 export function MigsVideoBannerSection() {
   return (
-    <section className="w-full bg-white py-[36px] sm:py-[56px] lg:py-[80px] px-[18px] sm:px-[24px] lg:px-[60px]">
+    <section className="w-full bg-white pt-[12px] pb-[40px] sm:pt-[20px] sm:pb-[56px] lg:pt-[24px] lg:pb-[80px] px-[18px] sm:px-[24px] lg:px-[60px]">
       <div className="mx-auto max-w-[1200px] rounded-[18px] sm:rounded-[25px] bg-gradient-to-br from-[#EFFCFF] to-[#DFF9FF] p-[20px] sm:p-[40px] lg:p-[52px] grid grid-cols-1 lg:grid-cols-[0.95fr_1.05fr] gap-[22px] lg:gap-[48px] items-center">
         {/* Left Copy */}
         <motion.div

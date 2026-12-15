@@ -317,8 +317,8 @@ export default function VisitUsPage() {
       </section>
 
       {/* 2. Our Location Section */}
-      <section className="w-full bg-white pt-[80px] pb-[60px] px-[24px] lg:px-[60px]">
-        <div className="mx-auto max-w-[1200px] flex flex-col lg:flex-row items-center justify-center gap-[48px] lg:gap-[80px]">
+      <section className="w-full bg-white pt-[40px] pb-[24px] lg:pt-[56px] lg:pb-[28px] px-[18px] sm:px-[24px] lg:px-[60px]">
+        <div className="mx-auto max-w-[1200px] flex flex-col lg:flex-row items-center justify-center gap-[32px] lg:gap-[80px]">
           {/* Left Column: Clinic Waiting Room Image + See on Maps Cutout Badge */}
           <motion.div
             initial={{ opacity: 0, y: 24 }}
@@ -358,14 +358,14 @@ export default function VisitUsPage() {
               delay: 0.1,
               ease: [0.22, 1, 0.36, 1],
             }}
-            className="w-full max-w-[500px] flex flex-col items-start gap-[40px] lg:gap-[60px]"
+            className="w-full max-w-[500px] flex flex-col items-start gap-[24px] lg:gap-[44px]"
           >
             {/* Header Stack */}
-            <div className="flex flex-col items-start gap-[10px]">
-              <span className="font-sans text-[14px] font-semibold leading-[16.8px] uppercase text-[#0077B6]">
+            <div className="flex flex-col items-start gap-[8px] sm:gap-[10px]">
+              <span className="font-sans text-[12px] sm:text-[14px] font-semibold leading-[16.8px] uppercase text-[#0077B6]">
                 {location.eyebrow}
               </span>
-              <h2 className="font-serif text-[34px] sm:text-[42px] font-normal leading-[50.4px] tracking-[-0.84px] capitalize text-black">
+              <h2 className="font-serif text-[26px] sm:text-[40px] lg:text-[42px] font-normal leading-[1.2] tracking-[-0.02em] capitalize text-black [text-wrap:balance]">
                 {location.heading}
               </h2>
             </div>
@@ -399,20 +399,20 @@ export default function VisitUsPage() {
       </section>
 
       {/* 3. FAQ Section (Visit Us 2-Column Split: Header Left + 5 Accordions Right) */}
-      <section className="w-full bg-white pt-[60px] pb-[80px] px-[24px] lg:px-[60px]">
-        <div className="mx-auto max-w-[1200px] flex flex-col lg:flex-row items-start justify-center gap-[40px] lg:gap-[60px]">
+      <section className="w-full bg-white pt-[24px] pb-[44px] lg:pt-[28px] lg:pb-[64px] px-[18px] sm:px-[24px] lg:px-[60px]">
+        <div className="mx-auto max-w-[1200px] flex flex-col lg:flex-row items-start justify-center gap-[28px] lg:gap-[60px]">
           {/* Left Column: Header Stack */}
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, amount: 0.4 }}
             transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
-            className="w-full lg:max-w-[500px] flex flex-col items-start gap-[10px]"
+            className="w-full lg:max-w-[500px] flex flex-col items-start gap-[8px] sm:gap-[10px]"
           >
-            <span className="font-sans text-[14px] font-semibold leading-[16.8px] uppercase text-[#0077B6]">
+            <span className="font-sans text-[12px] sm:text-[14px] font-semibold leading-[16.8px] uppercase text-[#0077B6]">
               {siteData.faq.eyebrow}
             </span>
-            <h2 className="font-serif text-[34px] sm:text-[42px] font-normal leading-[50.4px] tracking-[-0.84px] capitalize text-black">
+            <h2 className="font-serif text-[26px] sm:text-[40px] lg:text-[42px] font-normal leading-[1.2] tracking-[-0.02em] capitalize text-black [text-wrap:balance]">
               {siteData.faq.heading}
             </h2>
           </motion.div>

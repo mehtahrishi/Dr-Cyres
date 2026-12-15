@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import "./globals.css";
 import { siteData } from "@/data/siteData";
+import { MobileStickyCta } from "@/components/MobileStickyCta";
 
 export const metadata: Metadata = {
   title: siteData.brand.title,
@@ -31,6 +32,7 @@ export default function RootLayout({
       </head>
       <body className="font-sans antialiased bg-white text-black selection:bg-[#0077B6] selection:text-white">
         {children}
+        <MobileStickyCta />
       </body>
     </html>
   );

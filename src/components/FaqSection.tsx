@@ -21,7 +21,7 @@ export function FaqSection() {
   return (
     <section
       id="faq"
-      className="w-full bg-white py-[40px] sm:py-[56px] lg:pt-[80px] lg:pb-[120px] px-[18px] sm:px-[24px] lg:px-[60px]"
+      className="w-full bg-white pt-[24px] pb-[32px] sm:pt-[32px] sm:pb-[40px] lg:pt-[36px] lg:pb-[40px] px-[18px] sm:px-[24px] lg:px-[60px]"
     >
       <div className="mx-auto max-w-[1200px] grid grid-cols-1 lg:grid-cols-[0.82fr_1.18fr] gap-[32px] lg:gap-[64px] items-start">
         {/* Left Column: Pale Ice Book an Appointment CTA Card */}

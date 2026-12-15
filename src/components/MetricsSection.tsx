@@ -6,8 +6,8 @@ import { siteData } from "@/data/siteData";
 
 export function MetricsSection() {
   return (
-    <section className="w-full bg-white py-[20px] sm:py-[36px] px-[18px] sm:px-[24px] lg:px-[60px]">
-      <div className="mx-auto max-w-[1200px] grid grid-cols-1 md:grid-cols-3 divide-y md:divide-y-0 md:divide-x divide-black/10">
+    <section className="w-full bg-white py-[20px] sm:py-[36px] px-[12px] sm:px-[24px] lg:px-[60px]">
+      <div className="mx-auto max-w-[1200px] grid grid-cols-3 divide-x divide-black/10">
         {siteData.metrics.map((metric, idx) => (
           <motion.div
             key={metric.value}
@@ -19,12 +19,12 @@ export function MetricsSection() {
               delay: idx * 0.1,
               ease: [0.22, 1, 0.36, 1],
             }}
-            className="flex items-center justify-start md:justify-center gap-[16px] sm:gap-[18px] py-[14px] md:py-[6px] px-[8px] md:px-[20px]"
+            className="flex flex-col md:flex-row items-center justify-start md:justify-center text-center md:text-left gap-[4px] md:gap-[18px] py-[4px] md:py-[6px] px-[8px] sm:px-[14px] md:px-[20px]"
           >
-            <span className="font-serif text-[36px] sm:text-[44px] lg:text-[50px] font-normal leading-[1.1] text-black tracking-[-0.02em] min-w-[78px] md:min-w-0">
+            <span className="font-serif text-[26px] sm:text-[38px] lg:text-[50px] font-normal leading-[1.1] text-black tracking-[-0.02em]">
               {metric.value}
             </span>
-            <p className="font-sans text-[13.5px] sm:text-[14px] font-normal leading-[1.4] text-[#03045E] whitespace-pre-line">
+            <p className="font-sans text-[11px] sm:text-[13px] md:text-[14px] font-normal leading-[1.35] text-[#03045E] whitespace-normal md:whitespace-pre-line">
               {metric.label}
             </p>
           </motion.div>

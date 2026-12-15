@@ -17,7 +17,7 @@ export function VideosSection() {
   return (
     <section
       id="videos"
-      className="w-full bg-white py-[40px] sm:py-[56px] lg:py-[80px] px-[18px] sm:px-[24px] lg:px-[60px]"
+      className="w-full bg-white py-[28px] sm:py-[36px] lg:py-[40px] px-[18px] sm:px-[24px] lg:px-[60px]"
     >
       <div className="mx-auto max-w-[1200px] flex flex-col items-center gap-[24px] lg:gap-[40px]">
         {/* Header */}
@@ -60,8 +60,8 @@ export function VideosSection() {
           })}
         </div>
 
-        {/* Video Grid — Direct Links to YouTube */}
-        <div className="w-full grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-[20px]">
+        {/* Video Grid — Centered Flex Wrap (Inverse Pyramid for Orphan Last Row) */}
+        <div className="w-full flex flex-wrap justify-center gap-[20px]">
           {filteredVideos.map((video, idx) => (
             <motion.a
               key={video.videoId}
@@ -76,7 +76,7 @@ export function VideosSection() {
                 delay: Math.min(idx * 0.04, 0.25),
                 ease: [0.22, 1, 0.36, 1],
               }}
-              className="group flex flex-col text-left gap-[14px] cursor-pointer"
+              className="group w-full sm:w-[calc(50%-10px)] lg:w-[calc(33.333%-13.34px)] flex flex-col text-left gap-[14px] cursor-pointer"
             >
               {/* Thumbnail Card with Signature Inverted Notch (notch outside overflow-hidden to prevent hover corner bleed) */}
               <div className="relative w-full aspect-video">

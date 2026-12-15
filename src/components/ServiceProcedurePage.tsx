@@ -194,8 +194,8 @@ export function ServiceProcedurePage({ data }: { data: ServicePageData }) {
       </section>
 
       {/* 2. White 3-Column Metrics Strip (exact MetricsSection style) */}
-      <section className="w-full bg-white py-[20px] sm:py-[36px] px-[18px] sm:px-[24px] lg:px-[60px]">
-        <div className="mx-auto max-w-[1200px] grid grid-cols-1 md:grid-cols-3 divide-y md:divide-y-0 md:divide-x divide-black/10">
+      <section className="w-full bg-white py-[20px] sm:py-[36px] px-[12px] sm:px-[24px] lg:px-[60px]">
+        <div className="mx-auto max-w-[1200px] grid grid-cols-3 divide-x divide-black/10">
           {data.metrics.map((metric, idx) => (
             <motion.div
               key={metric.label}
@@ -207,12 +207,12 @@ export function ServiceProcedurePage({ data }: { data: ServicePageData }) {
                 delay: idx * 0.1,
                 ease: [0.22, 1, 0.36, 1],
               }}
-              className="flex items-center justify-start md:justify-center gap-[16px] sm:gap-[18px] py-[14px] md:py-[6px] px-[8px] md:px-[20px]"
+              className="flex flex-col md:flex-row items-center justify-start md:justify-center text-center md:text-left gap-[4px] md:gap-[18px] py-[4px] md:py-[6px] px-[6px] sm:px-[14px] md:px-[20px]"
             >
-              <span className="font-serif text-[32px] sm:text-[42px] lg:text-[46px] font-normal leading-[1.1] text-black tracking-[-0.02em] whitespace-nowrap min-w-[96px] md:min-w-0">
+              <span className="font-serif text-[22px] sm:text-[36px] lg:text-[46px] font-normal leading-[1.1] text-black tracking-[-0.02em] whitespace-nowrap">
                 {metric.value}
               </span>
-              <p className="font-sans text-[13.5px] sm:text-[14px] font-normal leading-[1.4] text-[#03045E] whitespace-pre-line">
+              <p className="font-sans text-[10.5px] sm:text-[13px] md:text-[14px] font-normal leading-[1.35] text-[#03045E] whitespace-normal md:whitespace-pre-line">
                 {metric.label}
               </p>
             </motion.div>
@@ -304,32 +304,35 @@ export function ServiceProcedurePage({ data }: { data: ServicePageData }) {
                   delay: index * 0.08,
                   ease: [0.22, 1, 0.36, 1],
                 }}
-                className="group flex flex-row md:flex-col items-start gap-[16px] bg-[#F7FAFC] border border-black/[0.06] rounded-[16px] sm:rounded-[18px] p-[18px] sm:p-[24px] lg:p-[28px]"
+                className="group flex flex-col gap-[14px] sm:gap-[16px] bg-[#F7FAFC] border border-black/[0.06] rounded-[16px] sm:rounded-[18px] p-[18px] sm:p-[24px] lg:p-[28px]"
               >
-                <div className="w-[68px] h-[68px] sm:w-[96px] sm:h-[96px] lg:w-[116px] lg:h-[116px] shrink-0 flex items-center justify-center">
-                  <img
-                    src={
-                      step.illustration ||
-                      DEFAULT_STEP_ILLUSTRATIONS[index % 3]
-                    }
-                    alt={step.alt || step.title}
-                    width={116}
-                    height={116}
-                    className="w-full h-full object-contain [filter:hue-rotate(28deg)_saturate(1.25)] transition-transform duration-300 ease-out group-hover:scale-105"
-                  />
+                <div className="flex flex-row items-center gap-[14px] sm:gap-[16px]">
+                  <div className="w-[56px] h-[56px] sm:w-[68px] sm:h-[68px] shrink-0 flex items-center justify-center">
+                    <img
+                      src={
+                        step.illustration ||
+                        DEFAULT_STEP_ILLUSTRATIONS[index % 3]
+                      }
+                      alt={step.alt || step.title}
+                      width={68}
+                      height={68}
+                      className="w-full h-full object-contain [filter:hue-rotate(28deg)_saturate(1.25)] transition-transform duration-300 ease-out group-hover:scale-105"
+                    />
+                  </div>
+
+                  <div className="flex flex-col gap-[2px] text-left">
+                    <span className="font-sans text-[11.5px] sm:text-[12px] font-semibold uppercase tracking-[0.05em] text-[#0077B6]">
+                      {step.step}
+                    </span>
+                    <h3 className="font-serif text-[22px] sm:text-[24px] lg:text-[26px] font-normal leading-[1.2] tracking-[-0.02em] text-black">
+                      {step.title}
+                    </h3>
+                  </div>
                 </div>
 
-                <div className="flex flex-col gap-[6px] sm:gap-[8px] text-left">
-                  <span className="font-sans text-[11.5px] sm:text-[12px] font-semibold uppercase tracking-[0.05em] text-[#0077B6]">
-                    {step.step}
-                  </span>
-                  <h3 className="font-serif text-[21px] sm:text-[24px] lg:text-[26px] font-normal leading-[1.2] tracking-[-0.02em] text-black">
-                    {step.title}
-                  </h3>
-                  <p className="font-sans text-[14.5px] sm:text-[15px] lg:text-[16px] font-normal leading-[1.5] text-black/80">
-                    {step.description}
-                  </p>
-                </div>
+                <p className="font-sans text-[14.5px] sm:text-[15px] lg:text-[16px] font-normal leading-[1.55] text-black/80 text-left">
+                  {step.description}
+                </p>
               </motion.div>
             ))}
           </div>

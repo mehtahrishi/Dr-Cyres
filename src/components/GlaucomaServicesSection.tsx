@@ -57,7 +57,7 @@ export function GlaucomaServicesSection() {
   return (
     <section
       id="services"
-      className="w-full bg-white py-[40px] sm:py-[56px] lg:py-[88px] px-[18px] sm:px-[24px] lg:px-[60px]"
+      className="w-full bg-white pt-[36px] pb-[24px] sm:pt-[48px] sm:pb-[32px] lg:pt-[72px] lg:pb-[36px] px-[18px] sm:px-[24px] lg:px-[60px]"
     >
       <div className="mx-auto max-w-[1200px] flex flex-col gap-[26px] lg:gap-[48px]">
         {/* Section Header */}

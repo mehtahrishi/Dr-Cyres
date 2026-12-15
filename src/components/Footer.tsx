@@ -7,7 +7,7 @@ import { siteData } from "@/data/siteData";
 
 export function Footer() {
   return (
-    <footer className="relative w-full bg-[#03045E] text-white pt-[48px] pb-[36px] lg:pt-[100px] lg:pb-[60px] px-[18px] sm:px-[24px] lg:px-[60px] overflow-hidden">
+    <footer className="relative w-full bg-[#03045E] text-white pt-[44px] pb-[88px] md:pb-[40px] lg:pt-[64px] lg:pb-[56px] px-[18px] sm:px-[24px] lg:px-[60px] overflow-hidden">
       {/* Subtle organic decorative dark teal blobs on upper-left */}
       <div
         aria-hidden="true"
@@ -18,38 +18,35 @@ export function Footer() {
         className="pointer-events-none absolute top-[140px] -left-[80px] w-[320px] h-[320px] rounded-full bg-[#0077B6]/15 blur-[50px]"
       />
 
-      <div className="relative z-10 mx-auto max-w-[1200px] flex flex-col gap-[36px] lg:gap-[80px]">
-        {/* Top Centered CTA Block */}
+      <div className="relative z-10 mx-auto max-w-[1200px] flex flex-col gap-[32px] lg:gap-[44px]">
+        {/* Top Row: Logo (Left) + Editorial Quote (Right) */}
         <motion.div
-          initial={{ opacity: 0, y: 24 }}
+          initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, amount: 0.3 }}
-          transition={{ duration: 0.65, ease: [0.22, 1, 0.36, 1] }}
-          className="flex flex-col items-center text-center gap-[18px] lg:gap-[28px]"
+          transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
+          className="flex flex-col sm:flex-row items-center justify-between gap-[20px] sm:gap-[32px]"
         >
-          <div
+          <Link
+            href="/"
+            aria-label={siteData.brand.name}
             style={{
               backgroundColor: "#FFFFFF",
               borderRadius: "14px",
-              padding: "12px 18px",
+              padding: "10px 18px",
             }}
-            className="inline-flex items-center justify-center shadow-[0_12px_28px_rgba(0,0,0,0.3)]"
+            className="shrink-0 inline-flex items-center justify-center shadow-[0_12px_28px_rgba(0,0,0,0.3)] transition-transform duration-200 hover:scale-[1.02]"
           >
             <img
               src={siteData.brand.logoSquare}
               alt={`${siteData.brand.name} logo`}
-              className="h-[48px] sm:h-[68px] w-auto block"
+              className="h-[46px] sm:h-[56px] w-auto block"
             />
-          </div>
-          <h2 className="font-serif text-[24px] sm:text-[38px] lg:text-[42px] font-normal leading-[1.2] tracking-[-0.02em] text-white max-w-[520px] [text-wrap:balance]">
-            {siteData.footer.ctaHeading}
-          </h2>
-          <Link
-            href={siteData.footer.ctaButtonHref}
-            className="inline-flex items-center justify-center bg-white text-black font-sans text-[16px] sm:text-[18px] font-medium px-[22px] py-[12px] sm:px-[26px] sm:py-[14px] rounded-[12px] transition-all duration-200 hover:bg-white/90 hover:scale-[1.02] active:scale-[0.98]"
-          >
-            {siteData.footer.ctaButtonLabel}
           </Link>
+
+          <h2 className="font-serif italic text-[22px] sm:text-[28px] lg:text-[34px] font-normal leading-[1.25] tracking-[-0.015em] text-white/95 text-center sm:text-right [text-wrap:balance]">
+            &ldquo;{siteData.footer.ctaHeading}&rdquo;
+          </h2>
         </motion.div>
 
         {/* Horizontal Divider */}
@@ -100,22 +97,34 @@ export function Footer() {
           </div>
         </div>
 
-        {/* Bottom Disclaimer & Copyright */}
-        <div className="flex flex-col gap-[18px] pt-[12px] border-t border-white/10">
-          <p className="font-sans text-[13px] sm:text-[14px] font-normal leading-[1.55] text-white/50 max-w-[780px]">
-            {siteData.footer.disclaimer}
-          </p>
-          <p className="font-sans text-[13px] sm:text-[14px] font-normal text-white/50">
+        {/* Bottom Bar: Copyright (Left) + Developed By VirtuMedia (Right) */}
+        <div className="pt-[20px] border-t border-white/10 flex flex-col sm:flex-row items-center justify-between gap-[12px] text-center sm:text-left">
+          <p className="font-sans text-[13px] sm:text-[13.5px] font-normal text-white/60">
             {siteData.footer.copyrightPrefix}
             <a
               href={siteData.footer.creatorHref}
               target="_blank"
               rel="noopener noreferrer"
-              className="text-white/75 hover:text-white underline underline-offset-4 transition-colors"
+              className="text-white/80 hover:text-white underline underline-offset-4 transition-colors"
             >
               {siteData.footer.creatorLabel}
             </a>
           </p>
+
+          <a
+            href="https://virtumedia.in"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-[8px] font-sans text-[13.5px] font-normal text-white/70 hover:text-white transition-colors shrink-0"
+          >
+            <span>Developed By</span>
+            <img
+              src="/images/virtumedia-logo.png"
+              alt="VirtuMedia logo"
+              className="h-[18px] w-auto object-contain"
+            />
+            <span className="font-medium text-white">VirtuMedia</span>
+          </a>
         </div>
       </div>
     </footer>

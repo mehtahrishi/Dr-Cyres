@@ -24,7 +24,7 @@ export function TestimonialsSection() {
   return (
     <section
       id="reviews"
-      className="w-full bg-white py-[40px] sm:py-[56px] lg:py-[80px] overflow-hidden"
+      className="w-full bg-white pt-[24px] pb-[20px] sm:pt-[32px] sm:pb-[28px] lg:pt-[36px] lg:pb-[32px] overflow-hidden"
     >
       {/* Header Row */}
       <div className="mx-auto max-w-[1200px] px-[18px] sm:px-[24px] lg:px-[60px] mb-[24px] lg:mb-[44px] flex items-end justify-between gap-[12px]">

@@ -215,13 +215,6 @@ export function Navbar() {
                 {item.label}
               </Link>
             ))}
-            <Link
-              href={siteData.nav.cta.href}
-              onClick={() => setMobileOpen(false)}
-              className="mt-[4px] flex items-center justify-center bg-white text-black font-sans text-[16px] font-medium py-[12px] px-[20px] rounded-[10px]"
-            >
-              {siteData.nav.cta.label}
-            </Link>
           </motion.div>
         )}
       </AnimatePresence>

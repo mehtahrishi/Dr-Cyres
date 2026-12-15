@@ -12,7 +12,7 @@ export function DoctorsSection() {
   return (
     <section
       id="doctors"
-      className="w-full bg-white pt-[40px] pb-[40px] sm:pt-[64px] sm:pb-[56px] lg:pt-[110px] lg:pb-[80px] overflow-hidden"
+      className="w-full bg-white pt-[32px] pb-[16px] sm:pt-[44px] sm:pb-[20px] lg:pt-[48px] lg:pb-[20px] overflow-hidden"
     >
       <div className="mx-auto max-w-[1200px] px-[18px] sm:px-[24px] lg:px-[60px] flex flex-col items-center gap-[10px] mb-[26px] lg:mb-[60px]">
         <motion.div
